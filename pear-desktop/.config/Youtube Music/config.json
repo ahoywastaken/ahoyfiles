@@ -1,0 +1,116 @@
+{
+	"window-size": {
+		"width": 876,
+		"height": 1360
+	},
+	"window-maximized": true,
+	"window-position": {
+		"x": 0,
+		"y": 0
+	},
+	"url": "https://music.youtube.com/watch?v=dl-1TZJicZY&list=PL4M-4b6f4Q20LySTjpYvjjiCWWjb5G5pz&index=0",
+	"options": {
+		"tray": false,
+		"appVisible": true,
+		"autoUpdates": true,
+		"alwaysOnTop": false,
+		"hideMenu": false,
+		"hideMenuWarned": true,
+		"startAtLogin": false,
+		"disableHardwareAcceleration": false,
+		"removeUpgradeButton": false,
+		"restartOnConfigChanges": false,
+		"trayClickPlayPause": false,
+		"autoResetAppCache": false,
+		"resumeOnStart": true,
+		"likeButtons": "",
+		"proxy": "",
+		"startingPage": "",
+		"overrideUserAgent": false,
+		"usePodcastParticipantAsArtist": false,
+		"themes": [],
+		"customWindowTitle": ""
+	},
+	"plugins": {
+		"notifications": {},
+		"video-toggle": {
+			"mode": "custom"
+		},
+		"precise-volume": {
+			"enabled": true,
+			"steps": 1,
+			"arrowsShortcut": true,
+			"globalShortcuts": {
+				"volumeUp": "",
+				"volumeDown": ""
+			},
+			"savedVolume": 1
+		},
+		"discord": {
+			"listenAlong": true
+		},
+		"skip-disliked-songs": {
+			"enabled": true
+		},
+		"album-color-theme": {
+			"enabled": true,
+			"ratio": 0.6
+		},
+		"unobtrusive-player": {
+			"enabled": true
+		},
+		"blur-nav-bar": {
+			"enabled": false
+		},
+		"ambient-mode": {
+			"enabled": true
+		},
+		"album-actions": {
+			"enabled": false
+		},
+		"compact-sidebar": {
+			"enabled": true
+		},
+		"in-app-menu": {
+			"enabled": false,
+			"hideDOMWindowControls": false
+		},
+		"picture-in-picture": {
+			"enabled": false,
+			"alwaysOnTop": true,
+			"savePosition": true,
+			"saveSize": false,
+			"hotkey": "P",
+			"pip-position": [
+				10,
+				10
+			],
+			"pip-size": [
+				450,
+				275
+			],
+			"isInPiP": true,
+			"useNativePiP": true
+		},
+		"performance-improvement": {
+			"enabled": true
+		},
+		"do-not-track": {
+			"enabled": true
+		},
+		"transparent-player": {
+			"enabled": false
+		},
+		"navigation": {
+			"enabled": true
+		},
+		"clock": {
+			"enabled": false
+		}
+	},
+	"__internal__": {
+		"migrations": {
+			"version": "3.12.0"
+		}
+	}
+}

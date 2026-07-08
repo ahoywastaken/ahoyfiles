@@ -1,0 +1,3 @@
+[audio]
+notification_sound = "/home/ahoy/.local/share/noctalia/assets/sounds/notification.wav"
+sound_volume = 1.5
