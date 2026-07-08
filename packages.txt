@@ -1,0 +1,12 @@
+hyprland
+noctalia-git
+millenium yay
+mission-center
+yazi
+loupe
+qt6ct
+wireplumber
+nwg-look
+ncdu
+brightnessctl
+ddcutil

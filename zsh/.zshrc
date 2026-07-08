@@ -32,7 +32,4 @@ alias install='sudo pacman -S'
 
 # Run fastfetch only in interactive shells
 [[ -o interactive ]] && fastfetch
-# Added by LM Studio CLI (lms)
-#export PATH="$PATH:/home/ahoy/.lmstudio/bin"
-# End of LM Studio CLI section
 
