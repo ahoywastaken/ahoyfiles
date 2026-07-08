@@ -1,0 +1,64 @@
+remember_window_size  no
+initial_window_width  860
+initial_window_height 460
+
+term xterm-kitty
+
+# BEGIN_KITTY_FONTS
+font_family      family="JetBrainsMono Nerd Font"
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+# END_KITTY_FONTS
+
+foreground #c6cdd5
+background #191919
+background_opacity 0.6
+selection_foreground  #000000
+selection_background  #FFFACD
+url_color             #0087BD
+cursor                #81A1C1
+
+# black
+color0   #3B4252
+color8   #4C566A
+
+# red
+color1   #BF616A
+color9   #BF616A
+
+# green
+color2   #A3BE8C
+color10  #A3BE8C
+
+# yellow
+color3   #EBCB8B
+color11  #EBCB8B
+
+# blue
+color4  #81A1C1
+color12 #81A1C1
+
+# magenta
+color5   #B48EAD
+color13  #B48EAD
+
+# cyan
+color6   #88C0D0
+color14  #8FBCBB
+
+# white
+color7   #E5E9F0
+color15  #ECEFF4
+
+# CURSOR
+cursor_trail 1
+cursor_trail_decay 0.1 0.4
+cursor_trail_start_threshold 0
+# KEYBOARD SHORTCUTS
+
+map kitty_mod+plus change_font_size all +2.0
+map kitty_mod+minus change_font_size all -2.0
+
+# DEFAULT SHELL
+shell /usr/bin/zsh
