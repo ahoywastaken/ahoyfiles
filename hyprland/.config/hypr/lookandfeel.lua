@@ -136,7 +136,7 @@ hl.animation({
   leaf = "workspaces",
   enabled = true,
   speed = 5,
-  bezier = "overshot"
+  bezier = "winIn"
 })
 
 hl.animation({

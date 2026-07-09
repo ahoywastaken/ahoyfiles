@@ -1,9 +1,11 @@
+
+local scriptsDir = configDir .. "/scripts"
+
 ----------------
 -- KEYBINDS --
 ----------------
 
 local mod = "SUPER"
-local scriptsDir = "/scripts"
 
 -- Power menu
 hl.bind(
@@ -29,7 +31,6 @@ hl.bind(
     hl.dsp.exec_cmd(browser)
 )
 
--- File manager
 hl.bind(
     mod .. " + E",
     hl.dsp.exec_cmd(fileManager)
@@ -59,6 +60,14 @@ hl.bind(mod .. " + SHIFT + S", hl.dsp.exec_cmd("noctalia msg screenshot-region")
 hl.bind(
     mod .. " + SHIFT + R",
     hl.dsp.exec_cmd("hyprctl reload")
+)
+
+-- OBS save replay
+hl.bind(
+    "F8",
+    hl.dsp.pass({
+        window = "class:^(com\\.obsproject\\.Studio)$"
+    })
 )
 
 -- Microphone mute
@@ -146,6 +155,8 @@ hl.bind(mod .. " + SHIFT + Tab", hl.dsp.focus({ workspace = "m-1" }), { desc = "
 -- Special workspaces
 hl.bind(mod .. " + SHIFT + U", hl.dsp.window.move({ workspace = "special" }), { desc = "Move to scratchpad" })
 hl.bind(mod .. " + U",         hl.dsp.workspace.toggle_special(),              { desc = "Toggle scratchpad" })
+
+hl.bind(mod .. " + SHIFT + M", hl.dsp.window.move({ workspace = "special:music" }), { desc = "Move to music" })
 hl.bind(mod .. " + M", hl.dsp.workspace.toggle_special("music"), { desc = "Toggle music" })
 
 hl.bind(mod .. " + SHIFT + G", hl.dsp.window.move({ workspace = "special:games" }), { desc = "Move to games workspace" })

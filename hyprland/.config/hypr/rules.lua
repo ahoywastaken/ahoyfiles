@@ -7,6 +7,20 @@ local function rule(match_spec, props)
     hl.window_rule(rule_spec)
 end
 
+--------------------
+-- Noctalia rules --
+--------------------
+
+hl.layer_rule({
+    name = "noctalia",
+    match = {
+        namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd)$",
+    },
+    ignore_alpha = 0.5,
+    blur = true,
+    blur_popups = true,
+})
+
 ----------------
 -- WINDOW RULES --
 ----------------
@@ -15,15 +29,29 @@ rule(
     { name = "xwayland-fix", no_focus = true }
 )
 
+hl.window_rule({
+    match = {
+        class = "^(org.kde.dolphin)$",
+        title = "negative:^(Moving.*|Create New.*|Extract.*|Compress.*|Copying.*|Progress.*|Configure.*|Properties.*|Choose\\sApplication.*)$",
+    },
+    float = true,
+    move = {
+        "max(0, min(cursor_x - 650, monitor_w - 1320))",
+        "max(0, min(cursor_y - 50, monitor_h - 820))"
+    },
+    size = "1300 800",
+})
+
+-- Image Viewer
 rule(
-    { class = "dolphin" },
-    { opacity = 0.50 }
+    { class = "org.gnome.Loupe" },
+    { float = true, }
 )
 
 --- Keepassxc
 rule(
     { class = "keepassxc" },
-    { workspace = "special:keepassxc"} 
+    { workspace = "special:keepassxc", no_focus = true,} 
 )
 ---
 
@@ -42,7 +70,7 @@ rule(
 --- Music
 rule(
     { class = "kew-music" },
-    { workspace = "special:music", no_focus = true,}
+    { workspace = "special:music"}
 )
 
 rule(
