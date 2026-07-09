@@ -1,0 +1,9 @@
+{
+    "workbench.productIconTheme": "fluent-icons",
+    "workbench.colorTheme": "NoctaliaTheme",
+    "explorer.confirmDelete": false,
+    "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+    "security.workspace.trust.untrustedFiles": "open",
+    "git.confirmSync": false,
+    "git.enableSmartCommit": true
+}

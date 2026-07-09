@@ -1,29 +1,28 @@
 # ╭──────────────────╮
 # │ OH-MY-POSH theme │
 # ╰──────────────────╯
-eval "$(oh-my-posh init zsh --config ~/.config/kitty/tokyonight_storm.omp.json)"
+
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 export PATH="$HOME/.local/bin:$PATH"
-export HISTFILE="$HOME/.local/state/zsh/history"
-export LESSHISTFILE="$HOME/.local/state/less/history"
-export WGETRC="$HOME/.config/wgetrc"
-export VIMINIT='let $MYVIMRC = "$HOME/.config/vim/vimrc" | source $MYVIMRC'
 
+export HISTFILE="$HOME/.zsh_history"
 # ╭──────────────╮
 # │ ZSH PLUGINS  │
 # ╰──────────────╯
 
-plugins=(git)
+plugins=(
+    git
+    archlinux
+    docker
+    ssh
+    zsh-autosuggestions
+    zsh-syntax-highlighting
+)
 source $ZSH/oh-my-zsh.sh
-source ~/.config/zsh-plugins/archlinux/archlinux.plugin.zsh
-source ~/.config/zsh-plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-source ~/.config/zsh-plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
-source ~/.config/zsh-plugins/zsh-auto-notify/auto-notify.plugin.zsh
-source ~/.config/zsh-plugins/docker/docker.plugin.zsh
-source ~/.config/zsh-plugins/ssh/ssh.plugin.zsh
+eval "$(oh-my-posh init zsh --config ~/.config/kitty/tokyonight_storm.omp.json)"
 # ╭────────────╮
-# │ ZSH ALIAS  │
+# │ ZSH ALIAS  |
 # ╰────────────╯
 alias ls='lsd -la'
 alias update='sudo pacman -Syu'

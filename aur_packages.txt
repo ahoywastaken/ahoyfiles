@@ -1,0 +1,16 @@
+bibata-cursor-theme-bin
+docker-desktop
+extundelete
+konsave
+kwin-effect-rounded-corners-git
+kwin-effects-better-blur-dx
+millennium
+noctalia-git
+oh-my-posh-bin
+qbittorrent-enhanced-git
+qdirstat-bin
+rofi-power-menu
+sddm-silent-theme
+splix
+termius
+vscodium-bin

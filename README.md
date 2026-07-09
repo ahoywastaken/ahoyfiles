@@ -24,11 +24,23 @@ First, check out the dotfiles repo in your $HOME directory using git
 
 ```
 $ git clone git@github.com/ahoywastaken/ahoyfiles.git
-$ cd dotfiles
+$ cd ahoyfiles
 ```
 
 then use GNU stow to create symlinks
 
 ```
-$ stow .
+$ stow {pckg}
 ```
+
+
+### zsh Requirements
+
+```
+./install_zshstuff.sh
+```
+
+```
+curl -s https://ohmyposh.dev/install.sh | bash -s -- -d ~/.local/bin
+```
+

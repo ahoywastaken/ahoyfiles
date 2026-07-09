@@ -1,3 +1,387 @@
 [audio]
-notification_sound = "/home/ahoy/.local/share/noctalia/assets/sounds/notification.wav"
+enable_overdrive = true
+enable_sounds = true
+notification_sound = "~/.local/share/noctalia/assets/sounds/notification.wav"
 sound_volume = 1.5
+
+[bar.default]
+background_opacity = 0.59999998658895493
+center = [ "clock" ]
+end = [ "media", "tray", "notifications", "volume", "battery" ]
+font_family = "JetBrainsMono NF"
+font_weight = 400
+padding = 20
+scale = 1.300000011920929
+thickness = 40
+widget_spacing = 12
+
+    [bar.default.monitor.DP-1]
+    center = [ "media" ]
+    end = [ "tray", "notifications", "volume", "battery" ]
+
+    [bar.default.monitor.DP-2]
+    center = [ "date", "clock" ]
+    end = [ "group:g2", "tray", "notifications", "volume", "battery" ]
+    start = [ "launcher", "wallpaper", "workspaces", "input_volume" ]
+    thickness = 33
+
+        [[bar.default.monitor.DP-2.capsule_group]]
+        enabled = true
+        fill = "surface_variant"
+        id = "g2"
+        members = [ "sysmon", "temp" ]
+        opacity = 1.0
+        padding = 6.0
+
+[brightness]
+enable_ddcutil = true
+
+[control_center.calendar]
+show_events_card = false
+
+[[control_center.shortcuts]]
+type = "wallpaper"
+
+[[control_center.shortcuts]]
+type = "mic_mute"
+
+[[control_center.shortcuts]]
+type = "nightlight"
+
+[[control_center.shortcuts]]
+type = "bluetooth"
+
+[[control_center.shortcuts]]
+type = "clipboard"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+auto_hide = true
+background_opacity = 0.69999998435378075
+enabled = true
+launcher_icon = "flower"
+launcher_position = "start"
+magnification_scale = 1.1500000022351742
+pinned = [ "vesktop", "dolphin" ]
+reserve_space = false
+show_dots = true
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = false
+    timeout = 660.0
+
+[keybinds]
+validate = [ "Return", "KP_Enter", "space" ]
+
+[location]
+auto_locate = true
+
+[lockscreen]
+blur_intensity = 0.79999998211860657
+fingerprint = false
+tint_intensity = 0.24999999441206455
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@DP-2",
+    "lockscreen-login-box@DP-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000004"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 64.0
+    box_width = 400.0
+    cx = 1280.0
+    cy = 1008.0
+    output = "DP-1"
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.0
+        background_radius = 12.0
+        input_opacity = 0.14999999999999999
+        input_radius = 32.0
+        show_caps_lock = false
+        show_keyboard_layout = false
+        show_login_button = false
+        show_password_hint = false
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 895.0
+    output = "DP-2"
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.0
+        background_radius = 12.0
+        input_opacity = 0.14999999999999999
+        input_radius = 32.0
+        show_caps_lock = false
+        show_keyboard_layout = false
+        show_login_button = false
+        show_password_hint = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 256.0
+    box_width = 816.0
+    cx = 1280.0
+    cy = 720.0
+    output = "DP-1"
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        background_opacity = 0.0
+        background_padding = 16
+        background_radius = 31
+        clock_style = "digital"
+        font_family = "JetBrainsMono Nerd Font"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 128.0
+    box_width = 240.0
+    cx = 1280.0
+    cy = 912.0
+    output = "DP-1"
+    rotation = 0.0
+    type = "weather"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+        font_family = "JetBrainsMono Nerd Font"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
+    box_height = 128.0
+    box_width = 640.0
+    cx = 1280.0
+    cy = 528.0
+    output = "DP-1"
+    rotation = -0.0
+    type = "label"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
+        background = false
+        background_opacity = 0.0
+        font_family = "JetBrainsMono Nerd Font"
+        opacity = 1.0
+        title = "Session Locked"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000005]
+    box_height = 320.0
+    box_width = 448.0
+    cx = 1664.0
+    cy = 1360.0
+    output = "DP-1"
+    rotation = 0.0
+    type = "sticker"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000005.settings]
+        background_opacity = 0.0
+        image_path = "/mnt/Merlin/Images/pochita.png"
+        opacity = 1.0
+
+[notification]
+background_opacity = 0.74999998323619366
+layer = "overlay"
+position = "top_center"
+
+[osd]
+background_opacity = 0.59999998658895493
+
+[plugin_settings."noctalia/mpvpaper"]
+mpv_options = ""
+picker_placement = "attached"
+video_directory = "~/Pictures/Wallpapers"
+
+[plugins]
+enabled = []
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/official-plugins"
+    name = "official"
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/community-plugins"
+    name = "community"
+
+[shell]
+app_icon_color = "on_surface_variant"
+avatar_path = "/mnt/Merlin/Images/profile pics/ad63fe5de6ace1c4f1b4ce6cb787e026c2bdc744 (Edited).jpg"
+clipboard_history_max_entries = 50
+corner_radius_scale = 1.5000000223517418
+font_family = "JetBrainsMono NF"
+password_style = "random"
+polkit_agent = true
+screen_time_enabled = true
+ui_scale = 1.2000000104308128
+
+    [shell.launcher]
+    session_search = true
+
+    [shell.panel]
+    control_center_placement = "floating"
+    session_placement = "floating"
+    transparency_mode = "glass"
+    wallpaper_placement = "floating"
+
+    [shell.screenshot]
+    directory = "/home/ahoy/Pictures/Screenshots"
+
+    [[shell.session.actions]]
+    action = "lock"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "1"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "logout"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "2"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "lock_and_suspend"
+    countdown_seconds = 0.0
+    enabled = false
+    shortcut = "3"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "reboot"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "4"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "shutdown"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "5"
+    variant = "destructive"
+
+[system.monitor]
+gpu_poll_seconds = 2
+
+[theme]
+builtin = "Eldritch"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "soft"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt" ]
+    community_ids = [ "zen-browser", "vscode", "discord", "steam" ]
+
+[wallpaper]
+directory = "~/Pictures/wallpapers"
+transition = [ "disc", "fade", "wipe", "zoom" ]
+transition_on_startup = true
+
+    [wallpaper.automation]
+    enabled = true
+    interval_seconds = 360
+
+    [wallpaper.default]
+    path = "~/Pictures/wallpapers/sceneries/FR17Vk7aAAAqakt.jpg"
+
+    [wallpaper.last]
+    path = "~/Pictures/wallpapers/sceneries/FR17Vk7aAAAqakt.jpg"
+
+    [wallpaper.monitors.DP-1]
+    path = "~/Pictures/wallpapers/sceneries/FR17Vk7aAAAqakt.jpg"
+
+    [wallpaper.monitors.DP-2]
+    path = "~/Pictures/wallpapers/sceneries/FR17Vk7aAAAqakt.jpg"
+
+[widget.bluetooth]
+enabled = false
+
+[widget.brightness]
+enabled = false
+
+[widget.clipboard]
+enabled = false
+
+[widget.control-center]
+enabled = true
+glyph = "flower"
+
+[widget.date]
+font_family = "JetBrainsMono NF"
+
+[widget.input_volume]
+scroll_step = 1
+
+[widget.mpvpaper]
+type = "noctalia/mpvpaper:mpvpaper"
+
+[widget.network]
+enabled = false
+show_label = false
+
+[widget.session]
+enabled = false
+
+[widget.sysmon]
+glyph = "cpu"
+stat = "cpu_temp"
+
+[widget.temp]
+glyph = "gpu-usage"
+stat = "gpu_temp"
+
+[widget.tray]
+enabled = true
+
+[widget.workspaces]
+active_pill_size = 2.0
+display = "none"
+labels_only_when_occupied = true
+pill_scale = 0.75
