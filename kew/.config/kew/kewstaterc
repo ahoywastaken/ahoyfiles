@@ -9,7 +9,7 @@ repeatState=0
 
 shuffleEnabled=1
 
-lastVolume=5
+lastVolume=15
 
 [track cover]
 
@@ -29,5 +29,5 @@ colorMode=3
 
 theme=
 
-currentSongId=994
-currentSongSeconds=92,878861
+currentSongId=1724
+currentSongSeconds=316,106196

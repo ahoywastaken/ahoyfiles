@@ -51,7 +51,7 @@ rule(
 --- Keepassxc
 rule(
     { class = "keepassxc" },
-    { workspace = "special:keepassxc", no_focus = true,} 
+    { workspace = "special:keepassxc"} 
 )
 ---
 
@@ -70,7 +70,7 @@ rule(
 --- Music
 rule(
     { class = "kew-music" },
-    { workspace = "special:music"}
+    { workspace = "special:music", no_initial_focus = true,}
 )
 
 rule(
