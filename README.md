@@ -44,3 +44,8 @@ $ stow {pckg}
 curl -s https://ohmyposh.dev/install.sh | bash -s -- -d ~/.local/bin
 ```
 
+### sddm command
+
+```
+sudo stow -d ~/ahoyfiles -t / sddm
+```
