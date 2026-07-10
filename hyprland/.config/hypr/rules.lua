@@ -26,13 +26,13 @@ hl.layer_rule({
 ----------------
 rule(
     { class = "^$", title = "^$", xwayland = true, float = true },
-    { name = "xwayland-fix", no_focus = true }
+    { name = "xwayland-fix", no_focus = true, }
 )
 
 hl.window_rule({
     match = {
         class = "^(org.kde.dolphin)$",
-        title = "negative:^(Moving.*|Create New.*|Extract.*|Compress.*|Copying.*|Progress.*|Configure.*|Properties.*|Choose\\sApplication.*)$",
+        title = "negative:^(&Information.*|&Places.*|Create New.*|Extract.*|Compress.*|Copying.*|Progress.*|Configure.*|Properties.*|Choose\\sApplication.*)$",
     },
     float = true,
     move = {
@@ -58,6 +58,11 @@ rule(
 --- Games launchers
 rule(
     { class = "The Honkers Railway Launcher" },
+    { float = true, center = true }
+)
+
+rule(
+    { class = "An Anime Game Launcher" },
     { float = true, center = true }
 )
 

@@ -1,0 +1,100 @@
+/**
+ * @name Glass'd
+ * @version 1.0.7
+ * @description A glass'd up Discord theme
+ * @author CapnKitten (Modified by ahoy)
+ *
+ * @website http://github.com/CapnKitten
+ * @source https://github.com/CapnKitten/BetterDiscord/blob/master/Themes/Translucence/css/source.css
+ * @donate https://paypal.me/capnkitten
+ * @invite jzJkA6Z
+ */
+ 
+@import url("https://capnkitten.github.io/BetterDiscord/Themes/Translucence/css/source.css");
+ 
+:root {
+    /* APP ELEMENTS */
+    --app-bg: #2e344060;
+    --app-margin: 7px;
+    --app-radius: 20px;
+    --light-angle: 0deg;
+ 
+    /* ACCENT HSL AND TEXT COLOR SETTINGS */
+    --accent-hue: 0;
+    --accent-saturation: 0%;
+    --accent-lightness: 75%;
+    --accent-opacity: 0.8;
+    --accent-text-color: hsl(0, 0%, 36%);
+ 
+    /* SIDEBARS AND CHAT AREA COLOR SETTINGS */
+    --sidebar-color: hsl(0, 0%, 36%,0.0);
+    --main-content-color: hsl(0, 0%, 36%,0.0);
+ 
+    /* MESSAGE SETTINGS */
+    --message-color: transparent;
+    --message-color-hover: hsl(0, 0%, 100%, 0.1);
+    --message-radius: 8px;
+    --message-padding-top: 5px;
+    --message-padding-side: 22px;
+ 
+    /* REPLY HSL COLOR SETTINGS */
+    --reply-hue: 226;
+    --reply-saturation: 77.4%;
+    --reply-lightness: 80%;
+    --reply-opacity: 0.2;
+ 
+    /* TEXTAREA SETTINGS */
+    --textarea-color: 255,255,255;
+    --textarea-alpha: 0.2;
+    --textarea-alpha-focus: 0.22;
+    --textarea-text-color: hsl(0,0%,100%);
+    --textarea-radius: 22px;
+ 
+    /* CARD SETTINGS */
+    --card-color: hsl(0,0%,0%,0.2);
+    --card-color-hover: hsl(0,0%,0%,0.3);
+    --card-color-select: hsl(0,0%,0%,0.5);
+ 
+    /* BUTTON SETTINGS */
+    --button-height: 32px;
+    --button-padding: 0 16px;
+    --button-action-color: hsl(0,0%,0%,0.3);
+    --button-radius: 16px;
+
+    /* POPOUT SETTINGS */
+    --popout-color: hsl(0,0%,0%,0.46);
+    --popout-blur: 6px;
+    --popout-radius: 18px;
+    --popout-shadow: 0 20px 40px hsl(0,0%,0%,0.44);
+    --popout-shadow-border: none; /* Set this variable to none to remove the popout liquid glass border */
+
+	/* LIQUID GLASS SETTINGS */
+	--light-angle: 40deg;
+
+	/* Remove the opening and closing comment brackets to remove the liquid glass shadow */
+	--liquid-glass-shadow: none;
+}
+ 
+@supports (color:color-mix(in lch,red,blue)) {
+    .visual-refresh .theme-dark,
+    .visual-refresh.theme-dark {
+        /* TEXT COLOR SETTINGS */
+        --text-primary: hsl(0,0%,100%);
+        --text-secondary: hsl(0,0%,77%);
+ 
+        /* CHANNEL COLOR SETTINGS */
+        --channels-default: hsl(0,0%,62%);
+        --channel-icon: hsl(0,0%,62%);
+ 
+        /* ICON COLOR SETTINGS */
+        --icon-primary: hsl(0,0%,96%);
+        --icon-secondary: hsl(0,0%,84%);
+        --icon-tertiary: hsl(0,0%,71%);
+ 
+        /* INTERACTIVE COLOR SETTINGS */
+        --interactive-normal: hsl(0,0%,79%);
+        --interactive-hover: hsl(0,0%,91%);
+        --interactive-active: hsl(0,0%,100%);
+        --interactive-muted: hsl(0,0%,43%);
+    }
+}

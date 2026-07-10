@@ -1,0 +1,19 @@
+{
+    "discordBranch": "stable",
+    "minimizeToTray": true,
+    "arRPC": false,
+    "customTitleBar": true,
+    "staticTitle": false,
+    "splashTheming": false,
+    "enableSplashScreen": false,
+    "tray": true,
+    "splashColor": "rgb(175, 179, 182)",
+    "splashBackground": "rgb(26, 31, 35)",
+    "audio": {
+        "workaround": true
+    },
+    "spellCheckLanguages": [
+        "en-US",
+        "en"
+    ]
+}
