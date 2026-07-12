@@ -13,6 +13,8 @@ hl.bind(
     hl.dsp.exec_cmd("noctalia msg panel-toggle launcher /session")
 )
 
+hl.bind(mod .. " + L",          hl.dsp.exec_cmd("noctalia msg session lock"))
+
 -- Terminal
 hl.bind(
     "CTRL + ALT + T",
@@ -159,9 +161,11 @@ hl.bind(mod .. " + U",         hl.dsp.workspace.toggle_special(),              {
 hl.bind(mod .. " + SHIFT + M", hl.dsp.window.move({ workspace = "special:music" }), { desc = "Move to music" })
 hl.bind(mod .. " + M", hl.dsp.workspace.toggle_special("music"), { desc = "Toggle music" })
 
-hl.bind(mod .. " + SHIFT + G", hl.dsp.window.move({ workspace = "special:games" }), { desc = "Move to games workspace" })
-hl.bind(mod .. " + G",         hl.dsp.workspace.toggle_special("games"),              { desc = "Toggle games workspace" })
 hl.bind(mod .. " + K", hl.dsp.workspace.toggle_special("keepassxc"), { desc = "Toggle KeePassXC" })
+
+hl.bind(mod .. " + SHIFT + G", hl.dsp.window.move({ workspace = "special:gaming" }), { desc = "Move to gaming workspace" })
+hl.bind(mod .. " + G",         hl.dsp.workspace.toggle_special("gaming"),              { desc = "Toggle gaming workspace" })
+
 
 -- Workspace binds (1-10) using loops
 for i = 1, 9 do

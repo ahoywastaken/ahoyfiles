@@ -37,29 +37,29 @@ body {
   --colors: on;
 
   /* Text */
-  --text-0: #22221b;
-  --text-1: #f3f3f2;
-  --text-2: #f3f3f2;
-  --text-3: color-mix(in srgb, #f3f3f2 70%, #6b6d59);
-  --text-4: color-mix(in srgb, #f3f3f2 50%, #6b6d59);
-  --text-5: color-mix(in srgb, #f3f3f2 35%, #6b6d59);
+  --text-0: #231a1f;
+  --text-1: #f3f2f2;
+  --text-2: #f3f2f2;
+  --text-3: color-mix(in srgb, #f3f2f2 70%, #77626d);
+  --text-4: color-mix(in srgb, #f3f2f2 50%, #77626d);
+  --text-5: color-mix(in srgb, #f3f2f2 35%, #77626d);
 
   /* Backgrounds */
-  --bg-1: #22221b;
-  --bg-2: #2d2e24;
-  --bg-3: #2d2e24;
-  --bg-4: #22221b;
+  --bg-1: #231a1f;
+  --bg-2: #302129;
+  --bg-3: #302129;
+  --bg-4: #231a1f;
 
-  --hover: #2d2e24;
-  --active: #2d2e24;
-  --message-hover: #2d2e24;
+  --hover: #302129;
+  --active: #302129;
+  --message-hover: #302129;
 
   /* Primary & Accents */
-  --accent-1: #bbc18b;
+  --accent-1: #d775a8;
   --accent-2: var(--accent-1);
-  --accent-3: #9bc1b7;
-  --accent-4: #2d2e24;
-  --accent-5: #85ad89;
+  --accent-3: #c76b6d;
+  --accent-4: #302129;
+  --accent-5: #c29770;
   --accent-6: var(--accent-1);
 
   /* Borders */
@@ -76,11 +76,11 @@ body {
   --pill-active: var(--accent-1);
 
   /* Status */
-  --online: #bbc18b;
-  --idle: #85ad89;
-  --dnd: #fd4663;
-  --streaming: #9bc1b7;
-  --offline: #6b6d59;
+  --online: #d775a8;
+  --idle: #c29770;
+  --dnd: #c73867;
+  --streaming: #c76b6d;
+  --offline: #77626d;
 }
 
 /* ===================== /
@@ -306,14 +306,14 @@ body {
 
 /* 1. Read channels (Set to requested 90% opacity for clear visibility) */
 [class*="link_"] * {
-  color: color-mix(in srgb, #f3f3f2 80%, transparent) !important;
+  color: color-mix(in srgb, #f3f2f2 80%, transparent) !important;
   opacity: 0.90 !important;
 }
 
 /* 2. Unread channels */
 [class*="modeUnread_"] [class*="link_"] *,
 [class*="modeUnreadImportant_"] [class*="link_"] * {
-  color: #f3f3f2 !important;
+  color: #f3f2f2 !important;
   opacity: 1 !important;
 }
 [class*="modeUnread_"] [class*="name_"],
@@ -323,22 +323,22 @@ body {
 
 /* 3. Selected channel */
 [class*="modeSelected_"] [class*="link_"] * {
-  color: #f3f3f2 !important;
+  color: #f3f2f2 !important;
   opacity: 1 !important;
 }
 
 /* 4. Muted channels */
 [class*="modeMuted_"] [class*="link_"] * {
-  color: color-mix(in srgb, #f3f3f2 45%, transparent) !important;
+  color: color-mix(in srgb, #f3f2f2 45%, transparent) !important;
   opacity: 0.55 !important;
 }
 
 /* 5. Direct messages (Set to requested 90% opacity for clear visibility) */
 [class*="privateChannels_"] [class*="channel_"] * {
-  color: color-mix(in srgb, #f3f3f2 80%, transparent) !important;
+  color: color-mix(in srgb, #f3f2f2 80%, transparent) !important;
   opacity: 0.90 !important;
 }
 [class*="privateChannels_"] [class*="selected_"] * {
-  color: #f3f3f2 !important;
+  color: #f3f2f2 !important;
   opacity: 1 !important;
 }

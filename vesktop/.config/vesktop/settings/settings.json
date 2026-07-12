@@ -5,7 +5,7 @@
     "themeLinks": [],
     "eagerPatches": false,
     "enabledThemes": [
-        "noctalia.theme.css"
+        "greyglass.css"
     ],
     "enableReactDevtools": false,
     "frameless": false,
@@ -614,6 +614,6 @@
         "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": false,
-        "settingsSyncVersion": 1783457962067
+        "settingsSyncVersion": 1783879219454
     }
 }
