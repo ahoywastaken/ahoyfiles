@@ -7,8 +7,8 @@
     "splashTheming": false,
     "enableSplashScreen": false,
     "tray": true,
-    "splashColor": "rgb(175, 178, 182)",
-    "splashBackground": "rgb(26, 30, 35)",
+    "splashColor": "rgb(219, 219, 219)",
+    "splashBackground": "rgb(18, 18, 20)",
     "audio": {
         "workaround": true
     },

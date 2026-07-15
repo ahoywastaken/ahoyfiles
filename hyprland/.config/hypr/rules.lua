@@ -42,6 +42,7 @@ hl.window_rule({ match = { class = "^(.*\\.exe)$", float = true }, primaryWorksp
 hl.window_rule({ match = { class = "^(vesktop|discord)$" }, 2 })
 hl.window_rule({ match = { class = "^(.*[Cc]alculator.*)$" }, float = true, size = "380 616" })
 hl.window_rule({ match = { class = "^(org.kde.keditfiletype)$" }, float = true })
+hl.window_rule({ match = { class = "^(io.github.diegopvlk.Cine)$" }, float = true })
 hl.window_rule({ match = { class = "^(org.kde.ark)$" }, size = "(monitor_w*0.40) (monitor_h*0.40)" })
 hl.window_rule({ match = { class = "^(.*satty.*)$" }, min_size = "850 450", float = true })
 hl.window_rule({ match = { class = "^(dev\\.)?(noctalia\\.Noctalia)$" }, float = true, size = "(monitor_w*0.70) (monitor_h*0.70)" })
@@ -83,7 +84,7 @@ rule(
 
 -- Gaming
 local gamingApps = "^(steam_app.*|gamescope)$"
-local gamingWorkspace = "name:gaming"
+local gamingWorkspace = "special:gaming"
 
 hl.window_rule({ match = { content = "game" }, workspace = gamingWorkspace })
 hl.window_rule({ match = { class = gamingApps }, workspace = gamingWorkspace })
