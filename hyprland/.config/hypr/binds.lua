@@ -14,7 +14,7 @@ hl.bind(
 )
 
 hl.bind(mod .. " + L",          hl.dsp.exec_cmd("noctalia msg session lock"))
-
+hl.bind("XF86PowerOff", hl.dsp.exec_cmd("noctalia msg panel-toggle session"), { locked = true })
 -- Terminal
 hl.bind(
     "CTRL + ALT + T",
@@ -143,6 +143,16 @@ hl.bind("ALT + Tab", function()
   hl.dispatch(hl.dsp.window.cycle_next())
   hl.dispatch(hl.dsp.window.alter_zorder({ mode = "top" }))
 end, { desc = "Cycle windows (alt-tab)" })
+
+-- Maximise
+hl.bind( mod .. " + D", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }),
+    { description = "Window: Maximize" })
+
+-- Fullscreen
+hl.bind( mod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }),
+    { description = "Window: Fullscreen" })
+hl.bind( mod .. " + ALT + F", hl.dsp.window.fullscreen_state({ internal = 0, client = 3, action = "toggle" }),
+    { description = "Window: Fullscreen spoof" })
 
 
 ----------------

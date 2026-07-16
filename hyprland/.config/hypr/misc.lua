@@ -5,8 +5,16 @@ hl.config({
     misc = {
         middle_click_paste = false,
         vrr = 3,
+        initial_workspace_tracking = false,
+        focus_on_activate = true
     },
     xwayland = {
         force_zero_scaling = true
     },
+    plugin = {
+        csgo_vulkan_fix = {
+            fix_mouse = true,
+        },
+    },
 })
+
