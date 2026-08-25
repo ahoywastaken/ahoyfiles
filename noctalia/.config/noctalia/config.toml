@@ -1,3 +1,6 @@
+[accessibility]
+ui_scale = 1.1500000096857548
+
 [audio]
 enable_overdrive = true
 enable_sounds = true
@@ -5,34 +8,38 @@ notification_sound = "~/.local/share/noctalia/assets/sounds/notification.wav"
 sound_volume = 1.5
 volume_change_sound = "/home/ahoy/notification-fixed.wav"
 
-[bar.default]
-background_opacity = 0.59999998658895493
-center = [ "clock" ]
-end = [ "media", "tray", "notifications", "volume", "battery" ]
-font_family = "JetBrainsMono NF"
-font_weight = 400
-padding = 20
-scale = 1.300000011920929
-thickness = 40
-widget_spacing = 12
+[bar]
+order = [ "default" ]
 
-    [bar.default.monitor.DP-1]
-    center = [ "media" ]
-    end = [ "tray", "notifications", "volume", "battery" ]
+    [bar.default]
+    background_opacity = 0.59999998658895493
+    center = [ "clock" ]
+    end = [ "media", "tray", "notifications", "volume", "battery" ]
+    font_family = "JetBrainsMono NF"
+    font_weight = 400
+    padding = 20
+    scale = 1.300000011920929
+    thickness = 40
+    widget_spacing = 12
 
-    [bar.default.monitor.DP-2]
-    center = [ "date", "clock" ]
-    end = [ "group:g2", "tray", "notifications", "volume", "battery" ]
-    start = [ "launcher", "wallpaper", "workspaces", "input_volume" ]
-    thickness = 33
+        [bar.default.monitor.DP-1]
+        center = [ "media" ]
+        end = [ "tray", "notifications", "volume", "battery" ]
+        start = [ "launcher", "wallpaper", "workspaces", "wallpaper_2" ]
 
-        [[bar.default.monitor.DP-2.capsule_group]]
-        enabled = true
-        fill = "surface_variant"
-        id = "g2"
-        members = [ "sysmon", "temp" ]
-        opacity = 1.0
-        padding = 6.0
+        [bar.default.monitor.DP-2]
+        center = [ "date", "clock" ]
+        end = [ "group:g2", "tray", "notifications", "volume", "battery", "summary" ]
+        start = [ "launcher", "wallpaper", "workspaces", "input_volume" ]
+        thickness = 33
+
+            [[bar.default.monitor.DP-2.capsule_group]]
+            enabled = true
+            fill = "surface_variant"
+            id = "g2"
+            members = [ "sysmon", "temp" ]
+            opacity = 1.0
+            padding = 6.0
 
 [brightness]
 enable_ddcutil = true
@@ -117,7 +124,8 @@ widget_order = [
     "lockscreen-login-box@DP-1",
     "lockscreen-widget-0000000000000001",
     "lockscreen-widget-0000000000000002",
-    "lockscreen-widget-0000000000000004"
+    "lockscreen-widget-0000000000000004",
+    "lockscreen-widget-0000000000000006"
 ]
 
     [lockscreen_widgets.grid]
@@ -126,10 +134,10 @@ widget_order = [
     visible = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
-    box_height = 64.0
+    box_height = 70.0
     box_width = 400.0
-    cx = 1024.0
-    cy = 832.0
+    cx = 1280.0
+    cy = 1040.0
     output = "DP-1"
     rotation = 0.0
     type = "login_box"
@@ -138,16 +146,21 @@ widget_order = [
         background_color = "surface_variant"
         background_opacity = 0.0
         background_radius = 12.0
+        center_password_text = false
         input_opacity = 0.14999999999999999
         input_radius = 32.0
-        show_caps_lock = false
+        layout = "compact"
+        show_caps_lock = true
         show_keyboard_layout = false
         show_login_button = false
-        show_password_hint = false
+        show_media = false
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = false
 
     [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
-    box_height = 70.0
-    box_width = 400.0
+    box_height = 196.0
+    box_width = 720.0
     cx = 960.0
     cy = 895.0
     output = "DP-2"
@@ -158,18 +171,23 @@ widget_order = [
         background_color = "surface_variant"
         background_opacity = 0.0
         background_radius = 12.0
+        center_password_text = false
         input_opacity = 0.14999999999999999
         input_radius = 32.0
-        show_caps_lock = false
+        layout = "regular"
+        show_caps_lock = true
         show_keyboard_layout = false
         show_login_button = false
-        show_password_hint = false
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 256.0
     box_width = 816.0
-    cx = 1024.0
-    cy = 576.0
+    cx = 1280.0
+    cy = 720.0
     output = "DP-1"
     rotation = 0.0
     type = "clock"
@@ -185,8 +203,8 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
     box_height = 128.0
     box_width = 240.0
-    cx = 1024.0
-    cy = 736.0
+    cx = 1280.0
+    cy = 880.0
     output = "DP-1"
     rotation = 0.0
     type = "weather"
@@ -198,8 +216,8 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
     box_height = 128.0
     box_width = 640.0
-    cx = 1024.0
-    cy = 384.0
+    cx = 1280.0
+    cy = 544.0
     output = "DP-1"
     rotation = -0.0
     type = "label"
@@ -209,7 +227,24 @@ widget_order = [
         background_opacity = 0.0
         font_family = "JetBrainsMono Nerd Font"
         opacity = 1.0
-        title = "Session Locked"
+        title = " Session Locked "
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000006]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 1280.0
+    cy = 364.0
+    output = "DP-1"
+    rotation = 0.0
+    type = "media_player"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000006.settings]
+        background = false
+        background_opacity = 0.5
+        background_radius = 12
+        hide_when_no_media = false
+        layout = "horizontal"
+        shadow = true
 
 [notification]
 background_opacity = 0.74999998323619366
@@ -218,11 +253,6 @@ position = "top_center"
 
 [osd]
 background_opacity = 0.59999998658895493
-
-[plugin_settings."noctalia/mpvpaper"]
-mpv_options = ""
-picker_placement = "attached"
-video_directory = "~/Pictures/Wallpapers"
 
 [plugins]
 enabled = []
@@ -249,7 +279,12 @@ screen_time_enabled = true
 ui_scale = 1.2000000104308128
 
     [shell.launcher]
-    session_search = true
+
+        [shell.launcher.providers.session]
+        global = true
+
+    [shell.mpris]
+    blacklist = [ "zen" ]
 
     [shell.panel]
     control_center_placement = "floating"
@@ -269,7 +304,6 @@ ui_scale = 1.2000000104308128
 
     [[shell.session.actions]]
     action = "logout"
-    command = "loginctl terminate-user \"$USER\""
     countdown_seconds = 0.0
     enabled = true
     shortcut = "2"
@@ -301,14 +335,14 @@ gpu_poll_seconds = 2
 
 [theme]
 builtin = "Eldritch"
-community_palette = "Oxocarbon"
+community_palette = "Shien"
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "soft"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt" ]
-    community_ids = [ "zen-browser", "vscode", "discord", "steam" ]
+    community_ids = [ "pear-desktop", "zen-browser", "discord", "vscode", "heroiclauncher", "prismlauncher", "steam", "obs", "yazi" ]
 
 [wallpaper]
 directory = "~/Pictures/wallpapers"
@@ -320,16 +354,16 @@ transition_on_startup = true
     interval_seconds = 360
 
     [wallpaper.default]
-    path = "/home/ahoy/Pictures/wallpapers/anime/__monkey_d_luffy_tony_tony_chopper_and_usopp_one_piece_drawn_by_george_park__c4756e03aa6ac243fc316e95903b2cbc.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/sin-jong-hun-1.jpg"
 
     [wallpaper.last]
-    path = "/home/ahoy/Pictures/wallpapers/anime/__monkey_d_luffy_tony_tony_chopper_and_usopp_one_piece_drawn_by_george_park__c4756e03aa6ac243fc316e95903b2cbc.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/sin-jong-hun-1.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/ahoy/Pictures/wallpapers/anime/__monkey_d_luffy_tony_tony_chopper_and_usopp_one_piece_drawn_by_george_park__c4756e03aa6ac243fc316e95903b2cbc.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/sin-jong-hun-1.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/ahoy/Pictures/wallpapers/anime/__monkey_d_luffy_tony_tony_chopper_and_usopp_one_piece_drawn_by_george_park__c4756e03aa6ac243fc316e95903b2cbc.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/sin-jong-hun-1.jpg"
 
 [widget.bluetooth]
 enabled = false
@@ -346,12 +380,6 @@ glyph = "flower"
 
 [widget.date]
 font_family = "JetBrainsMono NF"
-
-[widget.input_volume]
-scroll_step = 1
-
-[widget.mpvpaper]
-type = "noctalia/mpvpaper:mpvpaper"
 
 [widget.network]
 enabled = false

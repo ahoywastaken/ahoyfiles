@@ -1,4 +1,6 @@
 [Added Associations]
+x-scheme-handler/modl=com.fluorine.manager.nxm-handler.desktop;
+x-scheme-handler/nxm=com.fluorine.manager.nxm-handler.desktop;
 application/json=codium.desktop;com.vscodium.codium.desktop;
 application/pdf=zen.desktop;
 application/x-docbook+xml=codium.desktop;com.vscodium.codium.desktop;
@@ -77,6 +79,8 @@ x-scheme-handler/ssh=kitty-open.desktop;Termius.desktop;
 x-scheme-handler/termius=termius.desktop;Termius.desktop;
 
 [Default Applications]
+x-scheme-handler/modl=com.fluorine.manager.nxm-handler.desktop;
+x-scheme-handler/nxm=com.fluorine.manager.nxm-handler.desktop;
 application/javascript=codium.desktop
 application/json=codium.desktop
 application/pdf=zen.desktop;
@@ -168,3 +172,4 @@ x-scheme-handler/lmstudio=LM Studio.desktop
 x-scheme-handler/mailto=zen.desktop;
 x-scheme-handler/ssh=kitty-open.desktop
 x-scheme-handler/termius=termius.desktop
+x-scheme-handler/jackify=com.jackify.app.desktop

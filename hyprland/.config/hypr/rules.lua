@@ -42,6 +42,7 @@ hl.window_rule({ match = { class = "^(.*\\.exe)$", float = true }, primaryWorksp
 hl.window_rule({ match = { class = "^(vesktop|discord)$" }, 2 })
 hl.window_rule({ match = { class = "^(.*[Cc]alculator.*)$" }, float = true, size = "380 616" })
 hl.window_rule({ match = { class = "^(org.kde.keditfiletype)$" }, float = true })
+hl.window_rule({ match = { class = "^(io.bassi.Amberol)$" }, float = true })
 hl.window_rule({ match = { class = "^(io.github.diegopvlk.Cine)$" }, float = true })
 hl.window_rule({ match = { class = "^(org.kde.ark)$" }, size = "(monitor_w*0.40) (monitor_h*0.40)" })
 hl.window_rule({ match = { class = "^(.*satty.*)$" }, min_size = "850 450", float = true })
@@ -66,6 +67,13 @@ rule(
 )
 ---
 
+--- OBS
+rule(
+    { class = "com.obsproject.Studio" },
+    { workspace = "special:obs ", no_initial_focus = true,}
+)
+---
+
 --- Games launchers
 rule(
     { class = "The Honkers Railway Launcher" },
@@ -86,8 +94,6 @@ rule(
 local gamingApps = "^(steam_app.*|gamescope)$"
 local gamingWorkspace = "special:gaming"
 
-hl.window_rule({ match = { content = "game" }, workspace = gamingWorkspace })
-hl.window_rule({ match = { class = gamingApps }, workspace = gamingWorkspace })
 hl.window_rule({ match = { class = "^(steam)$", title = "^(Friends List)$" }, float = true })
 hl.window_rule({
     match = {
@@ -118,7 +124,23 @@ hl.window_rule({
     fullscreen       = false,
     fullscreen_state = 0,
 })
-
+-- Mod Organizer 2: keep it out of the gaming workspace and stop its
+-- flyout/submenus from being force-fullscreened by the rules above.
+hl.window_rule({
+    match = {
+        class         = gamingApps,
+        initial_title = "ModOrganizer",
+    },
+    float            = true,
+    fullscreen_state = 0,
+    no_blur = true,
+    no_shadow = true,
+})
+hl.window_rule({
+    name  = "suppress-fullscreen-mo2",
+    match = { class = gamingApps, initial_title = "ModOrganizer" },
+    suppress_event = "fullscreen",
+})
 
 ---
 

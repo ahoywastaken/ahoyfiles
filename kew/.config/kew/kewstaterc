@@ -1,7 +1,7 @@
 
 [miscellaneous]
 
-allowNotifications=1
+allowNotifications=0
 
 alwaysCrossfade=0
 
@@ -9,7 +9,7 @@ repeatState=0
 
 shuffleEnabled=1
 
-lastVolume=1
+lastVolume=3
 
 [track cover]
 
@@ -17,7 +17,7 @@ coverAnsi=0
 
 [visualizer]
 
-visualizerColortype=3
+visualizerColortype=5
 
 [chroma]
 
@@ -29,5 +29,5 @@ colorMode=3
 
 theme=
 
-currentSongId=2230
-currentSongSeconds=713,422826
+currentSongId=39
+currentSongSeconds=143,217404

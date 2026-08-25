@@ -1,8 +1,8 @@
 
 [miscellaneous]
 
-path=~/Music/
-allowNotifications=1
+path=~/Music
+allowNotifications=0
 stripTrackNumbers=1
 hideLogo=0
 hideHelp=0

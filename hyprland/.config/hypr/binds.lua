@@ -168,6 +168,9 @@ hl.bind(mod .. " + SHIFT + Tab", hl.dsp.focus({ workspace = "m-1" }), { desc = "
 hl.bind(mod .. " + SHIFT + U", hl.dsp.window.move({ workspace = "special" }), { desc = "Move to scratchpad" })
 hl.bind(mod .. " + U",         hl.dsp.workspace.toggle_special(),              { desc = "Toggle scratchpad" })
 
+hl.bind(mod .. " + SHIFT + O", hl.dsp.window.move({ workspace = "special:obs" }), { desc = "Move to obs" })
+hl.bind(mod .. " + O", hl.dsp.workspace.toggle_special("obs"), { desc = "Toggle obs" })
+
 hl.bind(mod .. " + SHIFT + M", hl.dsp.window.move({ workspace = "special:music" }), { desc = "Move to music" })
 hl.bind(mod .. " + M", hl.dsp.workspace.toggle_special("music"), { desc = "Toggle music" })
 
