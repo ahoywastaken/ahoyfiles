@@ -16,6 +16,7 @@ hl.layer_rule({
     match = {
         namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd)$",
     },
+    no_anim = true,
     ignore_alpha = 0.5,
     blur = true,
     blur_popups = true,
@@ -35,6 +36,13 @@ rule(
     { float = true, }
 )
 
+-- Kitty
+-- Image Viewer
+rule(
+    { class = "kitty" },
+    { float = true, }
+)
+
 -- Apps
 local primaryWorkspace = 1
 
@@ -49,7 +57,18 @@ hl.window_rule({ match = { class = "^(.*satty.*)$" }, min_size = "850 450", floa
 hl.window_rule({ match = { class = "^(dev\\.)?(noctalia\\.Noctalia)$" }, float = true, size = "(monitor_w*0.70) (monitor_h*0.70)" })
 hl.window_rule({
     match = {
-        class = "^(org.kde.dolphin)$",
+        class = "^(yazi)$",
+    },
+    float = true,
+    move = {
+        "max(0, min(cursor_x - 650, monitor_w - 1320))",
+        "max(0, min(cursor_y - 50, monitor_h - 820))"
+    },
+    size = "1300 800",
+})
+hl.window_rule({
+    match = {
+        class = "^(thunar)$",
         title = "negative:^(Moving.*|Create New.*|Extract.*|Compress.*|Copying.*|Progress.*|Configure.*|Properties.*|Choose\\sApplication.*)$",
     },
     float = true,

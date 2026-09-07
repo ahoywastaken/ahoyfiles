@@ -64,6 +64,13 @@ alias c='clear'
 eval "$(fzf --zsh)"
 eval "$(zoxide init --cmd cd zsh)"
 
-# Run fastfetch only in interactive shells
+# Randomize the fastfetch logo
+fastfetch() {
+  local img_dir="$HOME/.config/fastfetch/img"
+  local img
+  img=$(find -L "$img_dir" -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.gif' \) | shuf -n 1)
+  command fastfetch --logo "$img" --logo-type kitty "$@"
+}
+# Run fastfetch
 [[ -o interactive ]] && fastfetch
 

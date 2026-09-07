@@ -15,17 +15,24 @@ hl.bind(
 
 hl.bind(mod .. " + L",          hl.dsp.exec_cmd("noctalia msg session lock"))
 hl.bind("XF86PowerOff", hl.dsp.exec_cmd("noctalia msg panel-toggle session"), { locked = true })
+
 -- Terminal
 hl.bind(
     "CTRL + ALT + T",
     hl.dsp.exec_cmd(terminal)
 )
 
+-- Control center
+hl.bind(
+    mod .. " + S",
+    hl.dsp.exec_cmd("noctalia msg panel-toggle control-center")
+)
 -- Launcher
 hl.bind(
     "ALT + SPACE",
     hl.dsp.exec_cmd("noctalia msg panel-toggle launcher")
 )
+
 
 -- Browser
 hl.bind(

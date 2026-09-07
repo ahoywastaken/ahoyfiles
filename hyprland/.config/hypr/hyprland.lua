@@ -33,7 +33,7 @@ hl.monitor({
 ----------------
 
 terminal = "kitty"
-fileManager = "dolphin"
+fileManager = "env GDK_SCALE=1.5 thunar"
 menu = "rofi -show drun"
 browser = "zen-browser"
 taskManager = "missioncenter"

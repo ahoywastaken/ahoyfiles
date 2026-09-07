@@ -2,35 +2,26 @@
   "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
   "console_title_template": " {{ .Folder }} :: {{if .Root}}Admin{{end}}",
   "palette": {
-    "main-bg": "#24283b",
-    "terminal-red": "#f7768e",
-    "pistachio-green": "#9ece6a",
-    "terminal-green": "#73daca",
-    "terminal-yellow": "#e0af68",
-    "terminal-blue": "#7aa2f7",
-    "celeste-blue": "#b4f9f8",
-    "light-sky-blue": "#7dcfff",
-    "light-orange": "#ffad7d",
-    "terminal-white": "#c0caf5",
-    "white-blue": "#a9b1d6",
-    "blue-bell": "#9aa5ce",
-    "pastal-grey": "#cfc9c2",
-    "terminal-magenta": "#bb9af7",
-    "blue-black": "#565f89",
-    "terminal-black": "#414868",
-    "t-background": "p:main-bg"
+    "terminal-black": "0",
+    "terminal-red": "1",
+    "terminal-green": "2",
+    "terminal-yellow": "3",
+    "terminal-blue": "4",
+    "terminal-magenta": "5",
+    "light-sky-blue": "6",
+    "terminal-white": "7",
+    "blue-black": "8",
+    "light-orange": "9",
+    "pistachio-green": "10",
+    "celeste-blue": "12",
+    "pastal-grey": "14",
+    "white-blue": "15",
+    "t-background": "0"
   },
   "blocks": [
     {
       "alignment": "left",
       "segments": [
-        {
-          "type": "text",
-          "style": "plain",
-          "background": "transparent",
-          "foreground": "p:light-sky-blue",
-          "template": "\u256d\u2500\ue285 "
-        },
         {
           "type": "path",
           "style": "plain",
@@ -50,7 +41,7 @@
             "{{ if gt .Ahead 0 }}p:terminal-blue{{ end }}",
             "{{ if gt .Behind 0 }}p:celeste-blue{{ end }}"
           ],
-          "template": "({{ .HEAD}})",
+          "template": " ({{ .HEAD}})",
           "options": {
             "fetch_status": true,
             "branch_icon": "\ue725 "
@@ -113,13 +104,6 @@
       "newline": true,
       "segments": [
         {
-          "type": "text",
-          "style": "plain",
-          "background": "transparent",
-          "foreground": "p:light-sky-blue",
-          "template": "\u2570\u2500"
-        },
-        {
           "foreground": "p:light-orange",
           "style": "plain",
           "template": "\ue285",
@@ -132,12 +116,12 @@
   "secondary_prompt": {
     "background": "transparent",
     "foreground": "p:light-orange",
-    "template": "\u279c "
+    "template": "\ue285 "
   },
   "transient_prompt": {
     "background": "transparent",
     "foreground": "p:light-orange",
-    "template": "\u279c "
+    "template": "\ue285 "
   },
   "final_space": true,
   "version": 4,

@@ -7,15 +7,15 @@ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 hl.config({
     general = {
         gaps_in = 3,
-        gaps_out = 8,
-        border_size = 2,
+        gaps_out = 10,
+        border_size = 0,
     },
 
 
     decoration = {
         dim_special = 0.3,
-        rounding = 10,
-        rounding_power = 2,
+        rounding = 15,
+        rounding_power = 5,
 
         active_opacity = 1,
         inactive_opacity = 0.95,
@@ -23,7 +23,7 @@ hl.config({
 
         blur = {
             enabled = true,
-            xray = true,
+            xray = false,
             size = 5,
             passes = 3,
             special = true,
