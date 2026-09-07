@@ -37,7 +37,6 @@ rule(
 )
 
 -- Kitty
--- Image Viewer
 rule(
     { class = "kitty" },
     { float = true, }

@@ -22,11 +22,6 @@ hl.bind(
     hl.dsp.exec_cmd(terminal)
 )
 
--- Control center
-hl.bind(
-    mod .. " + S",
-    hl.dsp.exec_cmd("noctalia msg panel-toggle control-center")
-)
 -- Launcher
 hl.bind(
     "ALT + SPACE",
@@ -64,6 +59,12 @@ hl.bind(mod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 
 -- Screenshot
 hl.bind(mod .. " + SHIFT + S", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
+
+-- Wallpapers menu
+hl.bind(mod .. " + W", hl.dsp.exec_cmd("noctalia msg panel-toggle wallpaper"))
+
+-- Noctalia settings menu
+hl.bind(mod .. " + S", hl.dsp.exec_cmd("noctalia msg settings-toggle"))
 
 -- Reload config
 hl.bind(
