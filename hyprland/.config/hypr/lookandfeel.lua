@@ -178,14 +178,14 @@ hl.animation({
     enabled = true,
     speed = 2.8,
     bezier = "emphasizedDecel",
-    style = "slidevert"
+    style = "slide -50%"
 })
 hl.animation({
     leaf = "specialWorkspaceOut",
     enabled = true,
     speed = 1.2,
     bezier = "emphasizedAccel",
-    style = "slidevert"
+    style = "slide -50%"
 })
 -- zoom
 hl.animation({

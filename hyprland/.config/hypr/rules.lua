@@ -167,8 +167,8 @@ rule(
     { title = "kew" },
     { workspace = "special:music silent", no_initial_focus = true, float = true, 
         move = {
-            "(monitor_w - window_w) / 2",
-            "80"
+            "80",
+            "(monitor_h - (2 * 642 + 20)) / 2"
         },
     }
 )
@@ -177,10 +177,11 @@ rule(
     { class = "com.github.th-ch.youtube-music" },
     { workspace = "special:music", no_initial_focus = true, float = true, 
         move = {
-            "(monitor_w - 1320) / 2",
-            "monitor_h - 820 - 20"
+            "80",
+            "(monitor_h - (2 * 642 + 20)) / 2 + 642 + 20"
+            
         },
-        size = "1320 820",
+        size = "404 642",
     }
 )
 ---
