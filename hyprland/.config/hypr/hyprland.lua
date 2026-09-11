@@ -34,7 +34,7 @@ hl.monitor({
 
 terminal = "kitty"
 fileManager = "thunar"
-menu = "rofi -show drun"
+launcher = "noctalia msg panel-toggle launcher"
 browser = "zen-browser"
 taskManager = "missioncenter"
 

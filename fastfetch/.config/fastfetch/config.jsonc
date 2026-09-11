@@ -32,13 +32,18 @@
       "type": "os",
       "key": "{#keys}󰍹 OS:"
     },
+    // Desktop Environment
+    {
+      "type": "de",
+      "key": "{#keys}󰧨 DE:"
+    },
+    {
+      "type": "wm",
+      "key": "{#keys}󱂬 WM:"
+    },
     {
       "type": "kernel",
       "key": "{#keys}󰒋 Kernel:"
-    },
-    {
-      "type": "uptime",
-      "key": "{#keys}󰅐 Uptime:"
     },
     {
       "type": "packages",
@@ -46,10 +51,14 @@
       "format": "{all}"
     },
     "break",
-    // Desktop Environment
     {
-      "type": "de",
-      "key": "{#keys}󰧨 DE:"
+      "type": "uptime",
+      "key": "{#keys}󰅐 Uptime:"
+    },
+    {
+      "type": "command",
+      "key": "{#keys}󰃭 OS Age:",
+      "text": "birth=$(stat -c %W / 2>/dev/null); [ \"$birth\" = \"0\" ] || [ -z \"$birth\" ] && birth=$(stat -c %Y /); echo \"$(( ($(date +%s) - birth) / 86400 )) days\""
     },
     {
       "type": "shell",
@@ -58,10 +67,6 @@
     {
       "type": "terminalfont",
       "key": "{#keys}󰛖 Font:"
-    },
-    {
-      "type": "wm",
-      "key": "{#keys}󱂬 WM:"
     },
     "break",
     // Hardware Information

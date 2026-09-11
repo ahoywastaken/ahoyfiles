@@ -46,27 +46,27 @@ body {
   --radius-xxl: 0px !important;
   --radius-round: 0px !important;
 
-  --text-0: #1a110e;
-  --text-1: #f1dfd9;
-  --text-2: color-mix(in srgb, #f1dfd9 90%, transparent);
-  --text-3: color-mix(in srgb, #f1dfd9 75%, transparent);
-  --text-4: color-mix(in srgb, #f1dfd9 60%, transparent);
-  --text-5: color-mix(in srgb, #f1dfd9 45%, transparent);
+  --text-0: #131313;
+  --text-1: #e2e2e2;
+  --text-2: color-mix(in srgb, #e2e2e2 90%, transparent);
+  --text-3: color-mix(in srgb, #e2e2e2 75%, transparent);
+  --text-4: color-mix(in srgb, #e2e2e2 60%, transparent);
+  --text-5: color-mix(in srgb, #e2e2e2 45%, transparent);
 
-  --bg-1: #1a110e;
-  --bg-2: #53433e;
-  --bg-3: #53433e;
-  --bg-4: #1a110e;
+  --bg-1: #131313;
+  --bg-2: #474747;
+  --bg-3: #474747;
+  --bg-4: #131313;
 
-  --hover: #53433e;
-  --active: #53433e;
-  --message-hover: #53433e;
+  --hover: #474747;
+  --active: #474747;
+  --message-hover: #474747;
 
-  --accent-1: #ffb59a;
+  --accent-1: #55d6f4;
   --accent-2: var(--accent-1);
-  --accent-3: #e7beaf;
-  --accent-4: #53433e;
-  --accent-5: #d5c78e;
+  --accent-3: #b2cbd2;
+  --accent-4: #474747;
+  --accent-5: #bfc4eb;
   --accent-6: var(--accent-1);
 
   --border-light: color-mix(in srgb, var(--accent-1) 10%, transparent);
@@ -80,11 +80,11 @@ body {
   --list-active: var(--accent-1);
   --pill-active: var(--accent-1);
 
-  --online: #ffb59a;
-  --idle: #d5c78e;
+  --online: #55d6f4;
+  --idle: #bfc4eb;
   --dnd: #ffb4ab;
-  --streaming: #e7beaf;
-  --offline: #a08d86;
+  --streaming: #b2cbd2;
+  --offline: #919191;
 }
 
 /* --- GLOBAL RESET --- */
@@ -292,13 +292,13 @@ body {
 
 /* --- CHANNELS LIST --- */
 [class*="link_"] * {
-  color: #f1dfd9 !important;
+  color: #e2e2e2 !important;
   opacity: 0.65 !important;
 }
 
 [class*="modeUnread_"] [class*="link_"] *,
 [class*="modeUnreadImportant_"] [class*="link_"] * {
-  color: #f1dfd9 !important;
+  color: #e2e2e2 !important;
   opacity: 1 !important;
 }
 
@@ -308,24 +308,24 @@ body {
 }
 
 [class*="modeSelected_"] [class*="link_"] * {
-  color: #f1dfd9 !important;
+  color: #e2e2e2 !important;
   opacity: 1 !important;
 }
 
 [class*="modeMuted_"] [class*="link_"] * {
-  color: #f1dfd9 !important;
+  color: #e2e2e2 !important;
   opacity: 0.30 !important;
 }
 
 /* --- DIRECT MESSAGES --- */
 [class*="privateChannels_"] [class*="channel_"] * {
-  color: #f1dfd9 !important;
+  color: #e2e2e2 !important;
   opacity: 0.95 !important;
 }
 
 [class*="privateChannels_"] [class*="selected_"] *,
 [class*="privateChannels_"] [class*="channel_"]:hover * {
-  color: #f1dfd9 !important;
+  color: #e2e2e2 !important;
   opacity: 1 !important;
 }
 

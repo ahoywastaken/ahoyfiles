@@ -13,6 +13,7 @@
     "blue-black": "8",
     "light-orange": "9",
     "pistachio-green": "10",
+    "lightning-yellow": "#e8df61",
     "celeste-blue": "12",
     "pastal-grey": "14",
     "white-blue": "15",
@@ -25,11 +26,11 @@
         {
           "type": "path",
           "style": "plain",
-          "foreground": "p:light-orange",
+          "foreground": "p:terminal-green",
           "options": {
             "style": "folder"
           },
-          "template": "<b>{{ .Path }}</b> <p:light-sky-blue>\u26a1\ufe0e</>"
+          "template": "<b>{{ .Path }}</b> <p:lightning-yellow>\u26a1\ufe0e</>"
         },
         {
           "type": "git",
@@ -104,7 +105,7 @@
       "newline": true,
       "segments": [
         {
-          "foreground": "p:light-orange",
+          "foreground": "p:terminal-green",
           "style": "plain",
           "template": "\ue285",
           "type": "text"
