@@ -95,18 +95,18 @@ body {
   --message-hover: #47474740; /* messages when hovered */
 
   /* accent colors */
-  --accent-1: #55d6f4; /* links and other accent text */
-  --accent-2: #004e5c; /* small accent elements */
-  --accent-3: #b2cbd2; /* accent buttons */
-  --accent-4: #cee7ef; /* accent buttons when hovered */
-  --accent-5: #b2cbd2; /* accent buttons when clicked */
+  --accent-1: #51dbcd; /* links and other accent text */
+  --accent-2: #00504a; /* small accent elements */
+  --accent-3: #b1ccc7; /* accent buttons */
+  --accent-4: #cce8e3; /* accent buttons when hovered */
+  --accent-5: #b1ccc7; /* accent buttons when clicked */
   --accent-new: #ffb4ab; /* stuff that's normally red like mute/deafen buttons */
 
-    --mention: linear-gradient(to right, color-mix(in hsl, #004e5c, transparent 90%) 40%, transparent); /* background of messages that mention you */
-  --mention-hover: linear-gradient(to right, color-mix(in hsl, #004e5c, transparent 95%) 40%, transparent); /* background of messages that mention you when hovered */
+    --mention: linear-gradient(to right, color-mix(in hsl, #00504a, transparent 90%) 40%, transparent); /* background of messages that mention you */
+  --mention-hover: linear-gradient(to right, color-mix(in hsl, #00504a, transparent 95%) 40%, transparent); /* background of messages that mention you when hovered */
 
-    --reply: linear-gradient(to right, color-mix(in hsl, #3f4565, transparent 90%) 40%, transparent); /* background of messages that reply to you */
-  --reply-hover: linear-gradient(to right, color-mix(in hsl, #3f4565, transparent 95%) 40%, transparent); /* background of messages that reply to you when hovered */
+    --reply: linear-gradient(to right, color-mix(in hsl, #2f4961, transparent 90%) 40%, transparent); /* background of messages that reply to you */
+  --reply-hover: linear-gradient(to right, color-mix(in hsl, #2f4961, transparent 95%) 40%, transparent); /* background of messages that reply to you when hovered */
 
   /* status indicator colors */
   --online: var(--green-2); /* change to #43a25a for default */

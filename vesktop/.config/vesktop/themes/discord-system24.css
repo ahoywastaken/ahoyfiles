@@ -62,11 +62,11 @@ body {
   --active: #474747;
   --message-hover: #474747;
 
-  --accent-1: #55d6f4;
+  --accent-1: #51dbcd;
   --accent-2: var(--accent-1);
-  --accent-3: #b2cbd2;
+  --accent-3: #b1ccc7;
   --accent-4: #474747;
-  --accent-5: #bfc4eb;
+  --accent-5: #aec9e6;
   --accent-6: var(--accent-1);
 
   --border-light: color-mix(in srgb, var(--accent-1) 10%, transparent);
@@ -80,10 +80,10 @@ body {
   --list-active: var(--accent-1);
   --pill-active: var(--accent-1);
 
-  --online: #55d6f4;
-  --idle: #bfc4eb;
+  --online: #51dbcd;
+  --idle: #aec9e6;
   --dnd: #ffb4ab;
-  --streaming: #b2cbd2;
+  --streaming: #b1ccc7;
   --offline: #919191;
 }
 
