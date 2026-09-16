@@ -119,6 +119,8 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3" ]
 [brightness]
 enable_ddcutil = true
 
+[calendar]
+
 [control_center.calendar]
 show_events_card = false
 
@@ -163,7 +165,9 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
         [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
         background = false
         clock_style = "digital"
+        color = "#FFFFFF"
         format = "{:%A, %d %b}"
+        shadow = true
 
     [desktop_widgets.widget.desktop-widget-0000000000000002]
     box_height = 156.98046875
@@ -178,6 +182,7 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
 
         [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
         background = false
+        color = "#FFFFFF"
 
     [desktop_widgets.widget.desktop-widget-0000000000000003]
     box_height = 192.0
@@ -192,6 +197,7 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
 
         [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
         background = false
+        color = "#FFFFFF"
 
 [dock]
 auto_hide = true
@@ -415,7 +421,7 @@ enabled = []
 
 [shell]
 app_icon_color = "on_surface_variant"
-avatar_path = "/mnt/Merlin/Images/profile pics/ad63fe5de6ace1c4f1b4ce6cb787e026c2bdc744 (Edited).jpg"
+avatar_path = "/mnt/Merlin/Images/New Project.jpg"
 button_borders = false
 card_borders = false
 clipboard_history_max_entries = 50
@@ -429,7 +435,7 @@ settings_window_translucent = false
 ui_scale = 1.2000000104308128
 
     [shell.greeter_sync]
-    auto_sync = false
+    auto_sync = true
     passwordless_sync = true
 
     [shell.launcher]
@@ -452,7 +458,8 @@ ui_scale = 1.2000000104308128
     open_near_click_session = true
     open_near_click_wallpaper = true
     polkit_placement = "attached"
-    session_placement = "attached"
+    session_placement = "floating"
+    session_position = "center_right"
     transparency_mode = "solid"
     wallpaper_placement = "attached"
     wallpaper_position = "center"
@@ -461,11 +468,12 @@ ui_scale = 1.2000000104308128
     enabled = true
 
     [shell.screenshot]
+    annotate = true
     directory = "/home/ahoy/Pictures/Screenshots"
 
     [shell.session]
     grid = true
-    grid_columns = 2
+    grid_columns = 1
 
         [[shell.session.actions]]
         action = "lock"
@@ -507,15 +515,30 @@ gpu_poll_seconds = 2
 gpu_temp_activity_threshold = 65
 
 [theme]
-builtin = "Eldritch"
-community_palette = "Kanagawa Kasumi"
+builtin = "Noctalia"
+community_palette = "Tokyo Night Storm"
 mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-tonal-spot"
+wallpaper_scheme = "soft"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt" ]
-    community_ids = [ "pear-desktop", "discord", "vscode", "heroiclauncher", "prismlauncher", "steam", "fastfetch", "obs" ]
+    community_ids = [
+        "pear-desktop",
+        "discord",
+        "micro",
+        "obsidian",
+        "vscode",
+        "heroiclauncher",
+        "prismlauncher",
+        "steam",
+        "fastfetch",
+        "obs"
+    ]
+
+        [theme.templates.user.obsidian_extra]
+        input_path = "obsidian/obsidian.css"
+        output_path = "/mnt/Merlin/Documents/Vault/Vault/vault/.obsidian/snippets/noctalia.css"
 
 [wallpaper]
 directory = "~/Pictures/wallpapers"
@@ -527,16 +550,16 @@ transition_on_startup = true
     interval_seconds = 360
 
     [wallpaper.default]
-    path = "/home/ahoy/Pictures/wallpapers/sceneries/lighthouse2.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/catan-2.jpg"
 
     [wallpaper.last]
-    path = "/home/ahoy/Pictures/wallpapers/sceneries/lighthouse2.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/catan-2.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/ahoy/Pictures/wallpapers/sceneries/lighthouse2.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/catan-2.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/ahoy/Pictures/wallpapers/sceneries/lighthouse2.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/catan-2.jpg"
 
 [widget.audio_visualizer]
 width = 80
@@ -550,6 +573,9 @@ enabled = false
 [widget.clipboard]
 enabled = false
 
+[widget.clock]
+interactive = false
+
 [widget.control-center]
 enabled = true
 glyph = "flower"
@@ -561,6 +587,7 @@ type = "custom_button"
 
 [widget.custom_button_3]
 glyph = "calendar-week-filled"
+interactive = false
 type = "custom_button"
 
 [widget.date]
@@ -602,4 +629,4 @@ active_pill_size = 2.0
 capsule = true
 labels_only_when_occupied = true
 pill_scale = 0.75
-show_labels = false
+show_labels = true

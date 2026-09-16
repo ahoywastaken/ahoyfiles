@@ -44,7 +44,6 @@ taskManager = "missioncenter"
 
 hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
 hl.env("XCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_SIZE", "24")
 
 ----------------
 --   INPUT   --
@@ -63,6 +62,11 @@ hl.config({
             natural_scroll = false,
         },
     },
+})
+
+hl.device({
+    name = "opentabletdriver-virtual-tablet",
+    output = "DP-1"
 })
 
 ----------------

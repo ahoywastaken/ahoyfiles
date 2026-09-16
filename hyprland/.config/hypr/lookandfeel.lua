@@ -25,9 +25,6 @@ hl.config({
             size = 5,
             passes = 3,
             special = true,
-            contrast = 0.89,
-            vibrancy = 0.5,
-            vibrancy_darkness = 0.5,
             popups = false,
             popups_ignorealpha = 0.6,
             input_methods = true,
@@ -72,9 +69,9 @@ hl.curve("stall",                    { type = "bezier", points = { { 1, -0.1 }, 
 -- ============================================================
 
 -- Windows
-hl.animation({ leaf = "windowsIn",   enabled = true, speed = 3,  bezier = "emphasizedDecel", style = "popin 80%" })
+hl.animation({ leaf = "windowsIn",   enabled = true, speed = 3,  bezier = "standardDecel", style = "popin 80%" })
 hl.animation({ leaf = "fadeIn",      enabled = true, speed = 3,  bezier = "emphasizedDecel" })
-hl.animation({ leaf = "windowsOut",  enabled = true, speed = 2,  bezier = "emphasizedDecel", style = "popin 90%" })
+hl.animation({ leaf = "windowsOut",  enabled = true, speed = 3,  bezier = "standardDecel", style = "popin 90%" })
 hl.animation({ leaf = "fadeOut",     enabled = true, speed = 2,  bezier = "emphasizedDecel" })
 hl.animation({ leaf = "windowsMove", enabled = true, speed = 3,  bezier = "emphasizedDecel", style = "slide" })
 hl.animation({ leaf = "border",      enabled = true, speed = 10, bezier = "emphasizedDecel" })
@@ -91,8 +88,8 @@ hl.animation({ leaf = "fadeLayersOut", enabled = true, speed = 2.7, bezier = "st
 hl.animation({ leaf = "workspaces", enabled = true, speed = 7, bezier = "menu_decel", style = "slide" })
 
 -- Special workspace
-hl.animation({ leaf = "specialWorkspaceIn",  enabled = true, speed = 2.8, bezier = "emphasizedDecel", style = "slide -50%" })
-hl.animation({ leaf = "specialWorkspaceOut", enabled = true, speed = 1.2, bezier = "emphasizedAccel",  style = "slide -50%" })
+hl.animation({ leaf = "specialWorkspaceIn",  enabled = true, speed = 5, bezier = "expressiveDefaultSpatial", style = "slide -50%" })
+hl.animation({ leaf = "specialWorkspaceOut", enabled = true, speed = 5, bezier = "expressiveDefaultSpatial",  style = "slide -50%" })
 
 -- Zoom
 hl.animation({ leaf = "zoomFactor", enabled = true, speed = 3, bezier = "standardDecel" })

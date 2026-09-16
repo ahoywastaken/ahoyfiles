@@ -1,9 +1,22 @@
 {
     "workbench.productIconTheme": "fluent-icons",
     "workbench.colorTheme": "NoctaliaTheme",
+    "editor.fontFamily": "'JetBrains Mono', 'Fira Code', monospace",
+    "editor.fontSize": 14,
     "explorer.confirmDelete": false,
     "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
     "security.workspace.trust.untrustedFiles": "open",
     "git.confirmSync": false,
-    "git.enableSmartCommit": true
+    "git.enableSmartCommit": true,
+    "security.workspace.trust.enabled": false,
+    "json.schemaDownload.trustedDomains": {
+        "https://developer.microsoft.com/json-schemas/": true,
+        "https://github.com": true,
+        "https://json-schema.org/": true,
+        "https://json.schemastore.org/": true,
+        "https://raw.githubusercontent.com/devcontainers/spec/": true,
+        "https://raw.githubusercontent.com/microsoft/vscode/": true,
+        "https://schemastore.azurewebsites.net/": true,
+        "https://www.schemastore.org/": true
+    }
 }

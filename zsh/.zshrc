@@ -26,14 +26,13 @@ zinit snippet OMZP::kubectl
 zinit snippet OMZP::kubectx
 zinit snippet OMZP::command-not-found
 
+zinit ice from"gh-r" as"program" pick"zoxide"
+zinit light ajeetdsouza/zoxide
+
 # Load completions
 autoload -Uz compinit && compinit
 
 zinit cdreplay -q
-
-zinit ice from"gh-r" as"program" mv"oh-my-posh* -> oh-my-posh"
-zinit light JanDeDobbeleer/oh-my-posh
-
 eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/ahoy-tokyonightstorm.json)"
 
 # History
@@ -74,3 +73,4 @@ fastfetch() {
 # Run fastfetch
 [[ -o interactive ]] && fastfetch
 
+export PATH=/home/ahoy/.local/bin:$PATH

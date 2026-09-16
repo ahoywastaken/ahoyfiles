@@ -609,6 +609,9 @@
         },
         "NoticesAPI": {
             "enabled": true
+        },
+        "AddAttachments": {
+            "enabled": false
         }
     },
     "uiElements": {
@@ -625,6 +628,6 @@
         "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": false,
-        "settingsSyncVersion": 1788797740426
+        "settingsSyncVersion": 1789470974708
     }
 }

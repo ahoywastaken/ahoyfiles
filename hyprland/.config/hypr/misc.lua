@@ -6,7 +6,8 @@ hl.config({
         middle_click_paste = false,
         vrr = 3,
         initial_workspace_tracking = false,
-        focus_on_activate = true
+        focus_on_activate = true,
+        render_unfocused_fps = 144
     },
     xwayland = {
         force_zero_scaling = true
@@ -17,4 +18,3 @@ hl.config({
         },
     },
 })
-

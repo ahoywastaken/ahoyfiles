@@ -77,36 +77,36 @@ body {
   --colors: on; /* off: discord default colors, on: midnight custom colors */
 
   /* text colors */
-  --text-0: #131313; /* text on colored elements */
-  --text-1: #e2e2e2; /* other normally white text */
-  --text-2: #e2e2e2; /* headings and important text */
-  --text-3: #c6c6c6; /* normal text */
-  --text-4: #919191; /* icon buttons and channels */
-  --text-5: #474747; /* muted channels/chats and timestamps */
+  --text-0: #1a1f23; /* text on colored elements */
+  --text-1: #f2f2f3; /* other normally white text */
+  --text-2: #f2f2f3; /* headings and important text */
+  --text-3: #afb3b6; /* normal text */
+  --text-4: #616a71; /* icon buttons and channels */
+  --text-5: #5d6b76; /* muted channels/chats and timestamps */
 
   /* background and dark colors */
-  --bg-1: #0e0e0e; /* dark buttons when clicked */
-  --bg-2: #1b1b1b; /* dark buttons */
-  --bg-3: #1f1f1f; /* spacing, secondary elements */
-  --bg-4: #131313; /* main background color */
-  --hover: #e2e2e215; /* channels and buttons when hovered */
-  --active: #353535; /* channels and buttons when clicked or selected */
-  --active-2: #131313; /* extra state for transparent buttons */
-  --message-hover: #47474740; /* messages when hovered */
+  --bg-1: #0d0f11; /* dark buttons when clicked */
+  --bg-2: #161a1d; /* dark buttons */
+  --bg-3: #2b333b; /* spacing, secondary elements */
+  --bg-4: #1a1f23; /* main background color */
+  --hover: #f2f2f315; /* channels and buttons when hovered */
+  --active: #2d3943; /* channels and buttons when clicked or selected */
+  --active-2: #1a1f23; /* extra state for transparent buttons */
+  --message-hover: #21293040; /* messages when hovered */
 
   /* accent colors */
-  --accent-1: #51dbcd; /* links and other accent text */
-  --accent-2: #00504a; /* small accent elements */
-  --accent-3: #b1ccc7; /* accent buttons */
-  --accent-4: #cce8e3; /* accent buttons when hovered */
-  --accent-5: #b1ccc7; /* accent buttons when clicked */
-  --accent-new: #ffb4ab; /* stuff that's normally red like mute/deafen buttons */
+  --accent-1: #8ba7c1; /* links and other accent text */
+  --accent-2: #2f4e6a; /* small accent elements */
+  --accent-3: #8283b2; /* accent buttons */
+  --accent-4: #e0e1eb; /* accent buttons when hovered */
+  --accent-5: #8283b2; /* accent buttons when clicked */
+  --accent-new: #fd4663; /* stuff that's normally red like mute/deafen buttons */
 
-    --mention: linear-gradient(to right, color-mix(in hsl, #00504a, transparent 90%) 40%, transparent); /* background of messages that mention you */
-  --mention-hover: linear-gradient(to right, color-mix(in hsl, #00504a, transparent 95%) 40%, transparent); /* background of messages that mention you when hovered */
+    --mention: linear-gradient(to right, color-mix(in hsl, #2f4e6a, transparent 90%) 40%, transparent); /* background of messages that mention you */
+  --mention-hover: linear-gradient(to right, color-mix(in hsl, #2f4e6a, transparent 95%) 40%, transparent); /* background of messages that mention you when hovered */
 
-    --reply: linear-gradient(to right, color-mix(in hsl, #2f4961, transparent 90%) 40%, transparent); /* background of messages that reply to you */
-  --reply-hover: linear-gradient(to right, color-mix(in hsl, #2f4961, transparent 95%) 40%, transparent); /* background of messages that reply to you when hovered */
+    --reply: linear-gradient(to right, color-mix(in hsl, #402d54, transparent 90%) 40%, transparent); /* background of messages that reply to you */
+  --reply-hover: linear-gradient(to right, color-mix(in hsl, #402d54, transparent 95%) 40%, transparent); /* background of messages that reply to you when hovered */
 
   /* status indicator colors */
   --online: var(--green-2); /* change to #43a25a for default */

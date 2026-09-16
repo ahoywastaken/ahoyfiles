@@ -37,10 +37,6 @@ $ stow {pckg}
 ### zsh Requirements
 
 ```
-./install_zshstuff.sh
-```
-
-```
 curl -s https://ohmyposh.dev/install.sh | bash -s -- -d ~/.local/bin
 ```
 

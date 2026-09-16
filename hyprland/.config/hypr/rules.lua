@@ -133,27 +133,26 @@ rule(
     { workspace = "special:obs", no_initial_focus = true }
 )
 
--- ============================================================
--- Game launchers
--- ============================================================
-rule(
-    { class = "The Honkers Railway Launcher" },
-    { float = true, center = true }
-)
-
-rule(
-    { class = "An Anime Game Launcher" },
-    { float = true, center = true }
-)
-
-rule(
-    { class = "Sleepy Launcher" },
-    { float = true, center = true }
-)
 
 -- ============================================================
 -- Gaming
 -- ============================================================
+
+rule(
+    { content = "game" },
+    { workspace = gamingWorkspace }
+)
+
+rule(
+    { xdg_tag = "^(.*game.*)$" },
+    { workspace = gamingWorkspace, fullscreen_state = 2, content = "game", sync_fullscreen = true }
+)
+
+rule(
+    { class = gamingApps },
+    { workspace = gamingWorkspace, render_unfocused = true }
+)
+
 rule(
     { class = "^(steam)$", title = "^(Friends List)$" },
     { float = true }
@@ -166,22 +165,32 @@ rule(
 
 rule(
     {
-        class = gamingApps,
-        title = "^(.+)$",
+        class         = gamingApps,
+        title         = "^(.+)$",
         initial_title = "negative:^(.*\\\\home\\\\.*)$",
     },
     {
-        size = "monitor_w monitor_h",
+        content          = "game",
+        decorate         = false,
         fullscreen_state = 2,
-        content = "game",
+        size             = { "monitor_w", "monitor_h" },
+        sync_fullscreen  = true,
     }
 )
 
 rule(
-    { class = "^(steam_app.*)$", initial_title = "^$" },
-    { float = true, center = true, fullscreen = false, fullscreen_state = 0 }
+    {
+        class         = "^(steam_app.*)$",
+        initial_title = "^$",
+    },
+    {
+        center           = true,
+        float            = true,
+        fullscreen       = false,
+        fullscreen_state = 0,
+        workspace        = gamingWorkspace,
+    }
 )
-
 -- Mod Organizer 2: keep it out of the gaming workspace and stop its
 -- flyout/submenus from being force-fullscreened by the rules above.
 rule(
@@ -192,6 +201,38 @@ rule(
 rule(
     { class = gamingApps, initial_title = "ModOrganizer" },
     { name = "suppress-fullscreen-mo2", suppress_event = "fullscreen" }
+)
+
+-- ============================================================
+-- Hoyogames
+-- ============================================================
+rule(
+    { class = "The Honkers Railway Launcher" },
+    { float = true, center = true }
+)
+rule(
+    { class = "starrail.exe" },
+    { workspace = gamingWorkspace, fullscreen_state = 2 }
+)
+
+rule(
+    { class = "An Anime Game Launcher" },
+    { float = true, center = true }
+)
+
+rule(
+    { class = "Sleepy Launcher" },
+    { float = true, center = true }
+)
+rule(
+    { class = "zenlesszonezero.exe" },
+    { fullscreen_state = 2 }
+)
+
+-- Osu!
+rule(
+    { class = "osu!.exe" },
+    { workspace = gamingWorkspace, fullscreen_state = 2}
 )
 
 -- ============================================================
