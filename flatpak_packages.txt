@@ -1,5 +1,3 @@
-com.fluorine.manager
-com.obsproject.Studio
 com.vysp3r.ProtonPlus
 io.github.diegopvlk.Cine
 io.github.shonubot.Spruce
@@ -11,5 +9,4 @@ moe.launcher.sleepy-launcher
 moe.launcher.the-honkers-railway-launcher
 org.avidemux.Avidemux
 org.freedesktop.Piper
-org.gimp.GIMP
 sh.ppy.osu

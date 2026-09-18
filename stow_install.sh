@@ -11,6 +11,7 @@ DEFAULT_PACKAGES=(
     hyprland
     kitty
     zsh
+    fastfetch
 )
 
 # ============================================

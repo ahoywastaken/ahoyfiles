@@ -46,27 +46,27 @@ body {
   --radius-xxl: 0px !important;
   --radius-round: 0px !important;
 
-  --text-0: #1a1f23;
+  --text-0: #000000;
   --text-1: #f2f2f3;
   --text-2: color-mix(in srgb, #f2f2f3 90%, transparent);
   --text-3: color-mix(in srgb, #f2f2f3 75%, transparent);
   --text-4: color-mix(in srgb, #f2f2f3 60%, transparent);
   --text-5: color-mix(in srgb, #f2f2f3 45%, transparent);
 
-  --bg-1: #1a1f23;
-  --bg-2: #212930;
-  --bg-3: #212930;
-  --bg-4: #1a1f23;
+  --bg-1: #000000;
+  --bg-2: #011024;
+  --bg-3: #011024;
+  --bg-4: #000000;
 
-  --hover: #212930;
-  --active: #212930;
-  --message-hover: #212930;
+  --hover: #011024;
+  --active: #011024;
+  --message-hover: #011024;
 
-  --accent-1: #8ba7c1;
+  --accent-1: #679de4;
   --accent-2: var(--accent-1);
-  --accent-3: #8283b2;
-  --accent-4: #212930;
-  --accent-5: #9984b0;
+  --accent-3: #655cd6;
+  --accent-4: #011024;
+  --accent-5: #a066cc;
   --accent-6: var(--accent-1);
 
   --border-light: color-mix(in srgb, var(--accent-1) 10%, transparent);
@@ -80,11 +80,11 @@ body {
   --list-active: var(--accent-1);
   --pill-active: var(--accent-1);
 
-  --online: #8ba7c1;
-  --idle: #9984b0;
+  --online: #679de4;
+  --idle: #a066cc;
   --dnd: #fd4663;
-  --streaming: #8283b2;
-  --offline: #616a71;
+  --streaming: #655cd6;
+  --offline: #616871;
 }
 
 /* --- GLOBAL RESET --- */

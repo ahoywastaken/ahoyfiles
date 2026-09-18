@@ -30,18 +30,18 @@ $ cd ahoyfiles
 then use GNU stow to create symlinks
 
 ```
-$ stow {pckg}
+$ stow {pkg}
 ```
 
+If you have conflicts use : 
+```
+$ ./stow_install.sh {pkgs}
+```
+
+(This will backup overwritten files in your $HOME directory)
 
 ### zsh Requirements
 
 ```
 curl -s https://ohmyposh.dev/install.sh | bash -s -- -d ~/.local/bin
-```
-
-### sddm command
-
-```
-sudo stow -d ~/ahoyfiles -t / sddm
 ```
