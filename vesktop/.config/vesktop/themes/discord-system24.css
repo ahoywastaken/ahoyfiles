@@ -54,19 +54,19 @@ body {
   --text-5: color-mix(in srgb, #f2f2f3 45%, transparent);
 
   --bg-1: #000000;
-  --bg-2: #011024;
-  --bg-3: #011024;
+  --bg-2: #0d0f1a;
+  --bg-3: #0d0f1a;
   --bg-4: #000000;
 
-  --hover: #011024;
-  --active: #011024;
-  --message-hover: #011024;
+  --hover: #0d0f1a;
+  --active: #0d0f1a;
+  --message-hover: #0d0f1a;
 
-  --accent-1: #679de4;
+  --accent-1: #677ce4;
   --accent-2: var(--accent-1);
-  --accent-3: #655cd6;
-  --accent-4: #011024;
-  --accent-5: #a066cc;
+  --accent-3: #855cd6;
+  --accent-4: #0d0f1a;
+  --accent-5: #bb66cc;
   --accent-6: var(--accent-1);
 
   --border-light: color-mix(in srgb, var(--accent-1) 10%, transparent);
@@ -80,11 +80,11 @@ body {
   --list-active: var(--accent-1);
   --pill-active: var(--accent-1);
 
-  --online: #679de4;
-  --idle: #a066cc;
+  --online: #677ce4;
+  --idle: #bb66cc;
   --dnd: #fd4663;
-  --streaming: #655cd6;
-  --offline: #616871;
+  --streaming: #855cd6;
+  --offline: #636673;
 }
 
 /* --- GLOBAL RESET --- */

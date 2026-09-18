@@ -4,15 +4,15 @@
 * stylelint-disable at-rule-no-unknown
 */
 
-@define-color accent_color #679de4;
-@define-color accent_bg_color #679de4;
-@define-color accent_fg_color #181e25;
+@define-color accent_color #677ce4;
+@define-color accent_bg_color #677ce4;
+@define-color accent_fg_color #181b25;
 
 @define-color destructive_bg_color #fd4663;
-@define-color destructive_fg_color #181e25;
+@define-color destructive_fg_color #181b25;
 
 @define-color error_bg_color #fd4663;
-@define-color error_fg_color #181e25;
+@define-color error_fg_color #181b25;
 
 @define-color window_bg_color #000000;
 @define-color window_fg_color #f2f2f3;
@@ -24,19 +24,19 @@
 @define-color headerbar_fg_color #f2f2f3;
 @define-color headerbar_backdrop_color @window_bg_color;
 
-@define-color popover_bg_color #041a33;
+@define-color popover_bg_color #151927;
 @define-color popover_fg_color #f2f2f3;
 
-@define-color card_bg_color #041a33;
+@define-color card_bg_color #151927;
 @define-color card_fg_color #f2f2f3;
 
 @define-color dialog_bg_color #000000;
 @define-color dialog_fg_color #f2f2f3;
 
-@define-color overview_bg_color #041a33;
+@define-color overview_bg_color #151927;
 @define-color overview_fg_color #f2f2f3;
 
-@define-color sidebar_bg_color #041a33;
+@define-color sidebar_bg_color #151927;
 @define-color sidebar_fg_color #f2f2f3;
 @define-color sidebar_backdrop_color @window_bg_color;
 @define-color sidebar_border_color @window_bg_color;
@@ -57,15 +57,15 @@
 @define-color theme_unfocused_selected_fg_color @accent_fg_color;
 
 :root {
-    --accent-color: #679de4;
-    --accent-bg-color: #679de4; 
-    --accent-fg-color: #181e25;
+    --accent-color: #677ce4;
+    --accent-bg-color: #677ce4; 
+    --accent-fg-color: #181b25;
 
     --destructive-bg-color: #fd4663;
-    --destructive-fg-color: #181e25;
+    --destructive-fg-color: #181b25;
 
     --error-bg-color: #fd4663;
-    --error-fg-color: #181e25;
+    --error-fg-color: #181b25;
     --error-color: #fd4663;
 
     --window-bg-color: #000000;
@@ -78,30 +78,30 @@
     --headerbar-fg-color: #f2f2f3;
     --headerbar-backdrop-color: @window_bg_color;
 
-    --popover-bg-color: #041a33;
+    --popover-bg-color: #151927;
     --popover-fg-color: #f2f2f3;
 
-    --card-bg-color: #041a33;
+    --card-bg-color: #151927;
     --card-fg-color: #f2f2f3;
 
     --dialog-bg-color: #000000;
     --dialog-fg-color: #f2f2f3;
 
-    --overview-bg-color: #041a33;
+    --overview-bg-color: #151927;
     --overview-fg-color: #f2f2f3;
 
-    --sidebar-bg-color: #041a33;
+    --sidebar-bg-color: #151927;
     --sidebar-fg-color: #f2f2f3;
     --sidebar-backdrop-color: @window_bg_color;
     --sidebar-border-color: @window_bg_color;
 
-    --warning-bg-color: #451b64;
-    --warning-fg-color: #e7daf1;
-    --warning-color: #a066cc;
+    --warning-bg-color: #581b64;
+    --warning-fg-color: #e8e1ea;
+    --warning-color: #bb66cc;
 
-    --success-color: #655cd6;
-    --success-bg-color: #1c166a;
-    --success-fg-color: #dcdaf1;
+    --success-color: #855cd6;
+    --success-bg-color: #32166a;
+    --success-fg-color: #e4e1ea;
     
     --shade-color: rgba(0, 0, 0, 0.36);
 }
