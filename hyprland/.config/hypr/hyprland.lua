@@ -45,6 +45,12 @@ taskManager = "missioncenter"
 hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
 hl.env("XCURSOR_SIZE", "24")
 
+
+-- AWWW
+
+hl.env("AWWW_TRANSITION_FPS", "144")
+
+
 ----------------
 --   INPUT   --
 ----------------

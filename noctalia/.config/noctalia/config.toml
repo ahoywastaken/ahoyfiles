@@ -434,6 +434,9 @@ screen_time_enabled = true
 settings_window_translucent = false
 ui_scale = 1.2000000104308128
 
+    [shell.animation]
+    speed = 0.85000001266598701
+
     [shell.greeter_sync]
     auto_sync = true
     passwordless_sync = true
@@ -516,7 +519,7 @@ gpu_temp_activity_threshold = 65
 
 [theme]
 builtin = "Noctalia"
-community_palette = "Tokyo Night Storm"
+community_palette = "Kanagawa Dragon"
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "soft"
@@ -526,6 +529,7 @@ wallpaper_scheme = "soft"
     community_ids = [
         "pear-desktop",
         "discord",
+        "micro",
         "obsidian",
         "vscode",
         "heroiclauncher",
@@ -535,13 +539,14 @@ wallpaper_scheme = "soft"
         "obs"
     ]
 
-    [theme.templates.user.obsidian_extra]
-    input_path  = "obsidian/obsidian.css"
-    output_path = "/mnt/Merlin/Documents/Vault/Vault/vault/.obsidian/snippets/noctalia.css"
+        [theme.templates.user.obsidian_extra]
+        input_path = "obsidian/obsidian.css"
+        output_path = "/mnt/Merlin/Documents/Vault/Vault/vault/.obsidian/snippets/noctalia.css"
 
 [wallpaper]
 directory = "~/Pictures/wallpapers"
-transition = [ "disc", "fade", "wipe", "zoom" ]
+edge_smoothness = 0.0
+transition = [ "disc", "honeycomb", "wipe", "zoom" ]
 transition_on_startup = true
 
     [wallpaper.automation]
@@ -549,16 +554,16 @@ transition_on_startup = true
     interval_seconds = 360
 
     [wallpaper.default]
-    path = "/home/ahoy/Pictures/wallpapers/games/banyue (zenless_zone_zero) drawn by monokuro - 8e73848e23fccdd6df458987a130d8a0.png"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/FR17Ol-aUAAWO28.jpg"
 
     [wallpaper.last]
-    path = "/home/ahoy/Pictures/wallpapers/games/banyue (zenless_zone_zero) drawn by monokuro - 8e73848e23fccdd6df458987a130d8a0.png"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/FR17Ol-aUAAWO28.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/ahoy/Pictures/wallpapers/games/banyue (zenless_zone_zero) drawn by monokuro - 8e73848e23fccdd6df458987a130d8a0.png"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/FR17Ol-aUAAWO28.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/ahoy/Pictures/wallpapers/games/banyue (zenless_zone_zero) drawn by monokuro - 8e73848e23fccdd6df458987a130d8a0.png"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/FR17Ol-aUAAWO28.jpg"
 
 [widget.audio_visualizer]
 width = 80
@@ -599,9 +604,6 @@ scroll_step = 1
 [widget.launcher]
 glyph = "flower"
 
-[widget.mpvpaper]
-type = "noctalia/mpvpaper:mpvpaper"
-
 [widget.network]
 enabled = false
 show_label = false
@@ -626,6 +628,8 @@ enabled = true
 [widget.workspaces]
 active_pill_size = 2.0
 capsule = true
+font_family = "Noto Sans CJK JP Medium"
+label_source = "name"
 labels_only_when_occupied = true
 pill_scale = 0.75
 show_labels = true

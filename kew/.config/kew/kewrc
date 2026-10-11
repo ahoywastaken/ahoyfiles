@@ -90,7 +90,7 @@ mouseEnabled=1
 
 [discord]
 
-discordRPCEnabled=1
+discordRPCEnabled=0
 
 
 [chroma]

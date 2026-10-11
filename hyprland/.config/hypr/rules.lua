@@ -31,6 +31,12 @@ rule(
     { name = "xwayland-fix", no_focus = true }
 )
 
+-- Japanese numeral names for workspaces 1-10
+local jpNumerals = { "一", "二", "三", "四", "五", "六", "七", "八", "九", "十" }
+for i, name in ipairs(jpNumerals) do
+    hl.workspace_rule({ workspace = tostring(i), default_name = name })
+end
+
 -- ============================================================
 -- Apps
 -- ============================================================
@@ -266,6 +272,20 @@ rule(
     }
 )
 
+rule(
+    { class = "limusic-app"},
+    {
+        workspace = "special:music",
+        no_initial_focus = true,
+        float = true,
+        size = "1000 642",
+        move = {
+            "80",
+            "(monitor_h - (2 * window_h + 20)) / 2 + window_h + 20",
+        },
+    }
+)
+
 -- ============================================================
 -- Dialogues
 -- ============================================================
@@ -308,6 +328,18 @@ local modalMatches = {
 for _, m in ipairs(modalMatches) do
     rule(m, { float = true })
 end
+
+-- Picture in picture
+rule(
+    { title = "Picture-in-Picture" },
+    { 
+        float = true,
+        size = "760 480",
+        move = { "monitor_w - window_w + 80", "monitor_h - window_h - 20" },
+
+    }
+)
+
 
 -- ============================================================
 -- Global behavior tweaks
