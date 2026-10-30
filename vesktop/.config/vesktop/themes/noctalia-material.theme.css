@@ -35,51 +35,51 @@
 :root, .theme-dark, .theme-light {
   /* See options at https://github.com/CapnKitten/Material-Discord */
   /* Accent */
-  --accent-hue: 240;
-  --accent-saturation: 100%;
-  --accent-lightness: 87%;
-  --accent-text-color: #28286a;
+  --accent-hue: 192;
+  --accent-saturation: 16%;
+  --accent-lightness: 76%;
+  --accent-text-color: #243336;
 
   /* App */
-  --app-bg: #131317;
-  --main-color: #131317;
-  --main-alt: #131317;
-  --server-color: #131317;
-  --status-picker-color: #201f24;
-  --sidebar-panel-color: #201f24;
-  --chat-color: #131317;
-  --tooltip-color: #131317;
-  --tooltip-text-color: #e5e1e8;
+  --app-bg: #131314;
+  --main-color: #131314;
+  --main-alt: #131314;
+  --server-color: #131314;
+  --status-picker-color: #1f2020;
+  --sidebar-panel-color: #1f2020;
+  --chat-color: #131314;
+  --tooltip-color: #131314;
+  --tooltip-text-color: #e4e2e2;
 
   /* Message */
-  --message-color: #201f24;
+  --message-color: #1f2020;
   --message-color-hover: hsl(
     var(--accent-hue),
     calc(var(--accent-saturation) * var(--saturation-modifier) * var(--saturation-factor)),
     calc(var(--accent-lightness) * var(--lightness-modifier) * var(--ui-darkness-modifier) * 4)
   ) !important;
-  --message-color-alt: #2e2e48;
-  --attachment-color: #28286a;
-  --main-textarea-color: #c2c1ff;
-  --main-textarea-button-color: #28286a;
-  --main-textarea-color-alt: #c5c3e5;
-  --main-textarea-border: #201f24;
+  --message-color-alt: #2c3133;
+  --attachment-color: #243336;
+  --main-textarea-color: #b9c9cd;
+  --main-textarea-button-color: #243336;
+  --main-textarea-color-alt: #c2c7c9;
+  --main-textarea-border: #1f2020;
 
   /* Card */
-  --card-color-filled: #201f24;
-  --card-color-hover: #57579b;
-  --card-color-active: #57579b;
-  --card-color-alt: #444460;
-  --card-color-alt-hover: #c5c3e5;
-  --card-border-color: #201f24;
-  --card-header-text-color: #e5e1e8;
+  --card-color-filled: #1f2020;
+  --card-color-hover: #526164;
+  --card-color-active: #526164;
+  --card-color-alt: #424849;
+  --card-color-alt-hover: #c2c7c9;
+  --card-border-color: #1f2020;
+  --card-header-text-color: #e4e2e2;
 
   /* Slider & Switch */
-  --switch-knob-color: #201f24;
-  --switch-slider-color: #131317;
+  --switch-knob-color: #1f2020;
+  --switch-slider-color: #131314;
 
   /* Input */
-  --input-text-color: #e5e1e8;
+  --input-text-color: #e4e2e2;
 
   /* Misc */
   --app-watermark-one: "Noctalia";
