@@ -12,5 +12,5 @@ hl.config({
     xwayland = {
         force_zero_scaling = true
     },
-    --- plugin = { csgo_vulkan_fix = { fix_mouse = true } },
+    plugin = { csgo_vulkan_fix = { fix_mouse = true } },
 })

@@ -33,7 +33,7 @@ hl.monitor({
 ----------------
 
 terminal = "kitty"
-fileManager = "thunar"
+fileManager = "kitty -1 zsh -c yazi"
 launcher = "noctalia msg panel-toggle launcher"
 browser = "zen-browser"
 taskManager = "missioncenter"

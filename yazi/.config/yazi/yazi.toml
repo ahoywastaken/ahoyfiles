@@ -1,0 +1,16 @@
+[opener]
+codium = [
+  { run = 'codium %s', desc = "VSCodium", for = "unix", orphan = true },
+]
+
+[open]
+prepend_rules = [
+  { mime = "text/*", use = [ "codium", "edit" ] },
+  { url = "*.{toml,yaml,yml,md,conf,sh,lua,py,js,ts,json}", use = [ "codium", "edit" ] },
+]
+
+[[plugin.prepend_fetchers]]
+id    = "ffmpeg_stats"
+group = "ffmpeg_stats"
+url   = "*"
+run   = "ffmpeg-stats"

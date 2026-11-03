@@ -150,7 +150,7 @@ rule(
 )
 
 rule(
-    { xdg_tag = "^(.*game.*)$" },
+    { xdg_tag = "^(.*game.*)$", title = "negative:^Skyrim Special Edition$" },
     { workspace = gamingWorkspace, fullscreen_state = 2, content = "game", sync_fullscreen = true }
 )
 
@@ -173,7 +173,7 @@ rule(
     {
         class         = gamingApps,
         title         = "^(.+)$",
-        initial_title = "negative:^(.*\\\\home\\\\.*)$",
+        initial_title = "negative:^(ModOrganizer|Skyrim Special Edition|.*\\\\home\\\\.*)$",
     },
     {
         content          = "game",
@@ -197,20 +197,14 @@ rule(
         workspace        = gamingWorkspace,
     }
 )
--- Mod Organizer 2: keep it out of the gaming workspace and stop its
--- flyout/submenus from being force-fullscreened by the rules above.
+
 rule(
     { class = gamingApps, initial_title = "ModOrganizer" },
     { float = true, fullscreen_state = 0, no_blur = true, no_shadow = true }
 )
 
-rule(
-    { class = gamingApps, initial_title = "ModOrganizer" },
-    { name = "suppress-fullscreen-mo2", suppress_event = "fullscreen" }
-)
-
 -- ============================================================
--- Hoyogames
+-- other games
 -- ============================================================
 rule(
     { class = "The Honkers Railway Launcher" },
@@ -218,7 +212,7 @@ rule(
 )
 rule(
     { class = "starrail.exe" },
-    { workspace = gamingWorkspace, fullscreen_state = 2 }
+    { fullscreen_state = 2 }
 )
 
 rule(
@@ -233,6 +227,11 @@ rule(
 rule(
     { class = "zenlesszonezero.exe" },
     { fullscreen_state = 2 }
+)
+
+rule(
+    { title = "^Skyrim Special Edition$" },
+    { workspace = "5 silent", fullscreen_state = 2}
 )
 
 -- Osu!

@@ -8,7 +8,7 @@
     }
   },
   "logo": {
-    "source": "~/.config/fastfetch/img/2.png",
+    "source": "~/.config/fastfetch/img/*.png",
     "type": "kitty",
     "padding": {
       "top": 1,
