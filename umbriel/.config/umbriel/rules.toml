@@ -1,0 +1,255 @@
+# rules.toml -- layer rules and window rules (later rules win when two set the same field)
+# Not ported: the two xwayland no_focus rules (Umbriel already keeps focus off X11
+# notifications/popups), suppress_event maximize (no equivalent), and `negative:` matching
+# (Umbriel has no negation; see the codium/Heroic notes).
+
+# ============================================================
+# Layer rules
+# ============================================================
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
+blur = true
+blur_ignore_alpha = 0.6
+blur_optimized = true
+
+# ==
+
+[[window_rule]]
+match.content_type = "game"
+vrr = "always"
+
+[[window_rule]]
+match.content_type = "video"
+vrr = "always"
+
+# ============================================================
+# Apps
+# ============================================================
+[[window_rule]]
+match.app_id = '^org\.gnome\.Loupe$'
+default_floating = true
+
+[[window_rule]]
+match.app_id = 'kitty'
+default_floating = true
+default_floating_size_px = { width = 760, height = 480 }
+default_position = { x = 0, y = 0, anchor = "center" }
+
+[[window_rule]]
+match.app_id = '^(.*\.exe)$'
+default_floating = true
+default_workspace = 1
+default_fullscreen = false
+default_position = { x = 0, y = 0, anchor = "center" }
+
+[[window_rule]]
+match.app_id = '^(vesktop|discord)$'
+default_output = "DP-2"
+
+[[window_rule]]
+match.app_id = '^(org\.kde\.keditfiletype)$'
+default_floating = true
+
+[[window_rule]]
+match.app_id = '^(io\.bassi\.Amberol)$'
+default_floating = true
+
+[[window_rule]]
+match.app_id = '^(io\.github\.diegopvlk\.Cine)$'
+default_floating = true
+
+[[window_rule]]
+match.app_id = '^(org\.kde\.ark)$'
+default_floating_size = { width = 0.4, height = 0.4 }
+
+[[window_rule]]
+match.app_id = '^(dev\.)?(noctalia\.Noctalia)$'
+default_floating = true
+default_floating_size = { width = 0.7, height = 0.7 }
+
+# Thunar. NOTE: centered instead of cursor-relative.
+[[window_rule]]
+match.app_id = '^(thunar)$'
+match.title = '^.*\s-\sThunar$'
+default_floating = true
+default_floating_size_px = { width = 1300, height = 800 }
+default_position = { x = 0, y = 0, anchor = "center" }
+
+# ============================================================
+# Special workspaces -> scratchpads (hidden on open, like no_initial_focus)
+# ============================================================
+[[window_rule]]
+match.app_id = '^org\.keepassxc\.KeePassXC$'
+default_scratchpad = "keepassxc"
+
+[[window_rule]]
+match.app_id = '^com\.obsproject\.Studio$'
+default_scratchpad = "obs"
+default_focused = true
+background_render = true   # keep the replay buffer running while hidden
+
+# ============================================================
+# Gaming -> the GAME workspace on DP-1 (Mod+G)
+# default_focused = true makes the workspace come to the front when a game launches
+# Remove those lines if you'd rather it stay in the background.
+# ============================================================
+[[window_rule]]
+match.content_type = "game"
+default_workspace = "GAME"
+default_output = "DP-1"
+default_focused = true
+
+[[window_rule]]
+match.xdg_tag = '^(.*game.*)$'
+default_workspace = "GAME"
+default_output = "DP-1"
+default_fullscreen = true
+default_focused = true
+
+[[window_rule]]
+match.app_id = '^(steam_app.*|gamescope)$'
+default_workspace = "GAME"
+default_output = "DP-1"
+default_focused = true
+background_render = true   # render_unfocused
+
+[[window_rule]]
+match.app_id = '^(steam)$'
+match.title = '^(Friends List)$'
+default_floating = true
+
+[[window_rule]]
+match.app_id = '^(steam)$'
+match.title = '^(Launching\.{3})$'
+default_floating = true
+default_position = { x = 0, y = 0, anchor = "center" }
+default_workspace = "GAME"
+default_output = "DP-1"
+default_focused = true
+
+# Fullscreen + no decorations for game windows.
+# NOTE: `content = "game"` can't be forced (Umbriel only *matches* content type) and
+# initial_title doesn't exist, so the title is matched instead.
+[[window_rule]]
+match.app_id = '^(steam_app.*|gamescope)$'
+match.title = '^(.+)$'
+default_fullscreen = true
+border_width = 0
+corner_radius = 0
+shadow = false
+
+# Exception to the rule above (replaces the `negative:` initial_title match).
+# Skyrim and ModOrganizer are handled by their own rules further down.
+[[window_rule]]
+match.app_id = '^(steam_app.*|gamescope)$'
+match.title = '\\home\\'
+default_fullscreen = false
+
+[[window_rule]]
+match.app_id = '^(steam_app.*)$'
+match.title = '^$'
+default_floating = true
+default_fullscreen = false
+default_position = { x = 0, y = 0, anchor = "center" }
+default_workspace = "GAME"
+default_output = "DP-1"
+
+[[window_rule]]
+match.app_id = '^(steam_app.*|gamescope)$'
+match.title = 'ModOrganizer'
+default_floating = true
+default_fullscreen = false
+blur = false
+shadow = false
+
+# ============================================================
+# Other games
+# ============================================================
+[[window_rule]]
+match.app_id = 'The Honkers Railway Launcher'
+default_floating = true
+default_position = { x = 0, y = 0, anchor = "center" }
+
+[[window_rule]]
+match.app_id = 'starrail\.exe'
+default_fullscreen = true
+
+[[window_rule]]
+match.app_id = 'An Anime Game Launcher'
+default_floating = true
+default_position = { x = 0, y = 0, anchor = "center" }
+
+[[window_rule]]
+match.app_id = 'Sleepy Launcher'
+default_floating = true
+default_position = { x = 0, y = 0, anchor = "center" }
+
+[[window_rule]]
+match.app_id = 'zenlesszonezero\.exe'
+default_fullscreen = true
+
+# Osu!
+[[window_rule]]
+match.app_id = 'osu!\.exe'
+default_workspace = "GAME"
+default_output = "DP-1"
+default_fullscreen = true
+
+# ============================================================
+# Music
+# ============================================================
+[[window_rule]]
+match.title = 'kew'
+default_scratchpad = "music"
+default_floating = true
+default_floating_size_px = { width = 404, height = 642 }
+default_position = { x = 80, y = -331, anchor = "left" }
+
+[[window_rule]]
+match.app_id = '^com\.github\.th-ch\.youtube-music$'
+default_scratchpad = "music"
+default_floating = true
+default_floating_size_px = { width = 1000, height = 642 }
+default_position = { x = 80, y = 331, anchor = "left" }
+
+[[window_rule]]
+match.app_id = '^limusic-app$'
+default_scratchpad = "music"
+default_floating = true
+default_floating_size_px = { width = 1000, height = 642 }
+default_position = { x = 80, y = 331, anchor = "left" }
+
+# ============================================================
+# Dialogs
+# ============================================================
+
+# Utility windows
+[[window_rule]]
+match.app_id = ['^(kvantummanager|qt[56]ct|nwg-look)$', '^(org\.pulseaudio\.pavucontrol|blueman-manager|nm-applet|nm-connection-editor)$']
+default_floating = true
+
+[[window_rule]]
+match.title = '^(Winetricks.*|Protontricks.*)$'
+default_floating = true
+
+# Common modals
+[[window_rule]]
+match.title = [
+  '^(Open|Authentication Required|Add Folder to Workspace|Choose Files|Save As|Confirm to replace files|File Operation Progress)$',
+  '^(Open File)$',
+  '^(File Upload|Choose wallpaper|Library)(.*)$',
+  '^(.*dialog.*)$',
+]
+default_floating = true
+
+# hyprland-share-picker is dropped (not used under Umbriel).
+[[window_rule]]
+match.app_id = ['^([Xx]dg-desktop-portal-gtk)$', '^(.*dialog.*)$']
+default_floating = true
+
+# Picture in picture.
+[[window_rule]]
+match.title = 'Picture-in-Picture'
+default_floating = true
+default_floating_size_px = { width = 760, height = 480 }
+default_position = { x = 20, y = 20, anchor = "bottom_right" }

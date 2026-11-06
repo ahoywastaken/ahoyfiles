@@ -56,7 +56,7 @@ rule(
     {
         float = true,
         size = "760 480",
-        move = { "60", "monitor_h - window_h - 20" },
+        move = { "cursor_x - window_w / 2", "cursor_y - window_h / 2" },
     }
 )
 
@@ -93,18 +93,6 @@ rule(
 rule(
     { class = "^(dev\\.)?(noctalia\\.Noctalia)$" },
     { float = true, size = "(monitor_w*0.70) (monitor_h*0.70)" }
-)
-
-rule(
-    { class = "^(yazi)$" },
-    {
-        float = true,
-        move = {
-            "max(0, min(cursor_x - 650, monitor_w - 1320))",
-            "max(0, min(cursor_y - 50, monitor_h - 820))",
-        },
-        size = "1300 800",
-    }
 )
 
 rule(

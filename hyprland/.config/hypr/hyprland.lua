@@ -33,7 +33,7 @@ hl.monitor({
 ----------------
 
 terminal = "kitty"
-fileManager = "kitty -1 zsh -c yazi"
+fileManager = "kitty -1 env EDITOR=nano yazi"
 launcher = "noctalia msg panel-toggle launcher"
 browser = "zen-browser"
 taskManager = "missioncenter"
@@ -44,11 +44,6 @@ taskManager = "missioncenter"
 
 hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
 hl.env("XCURSOR_SIZE", "24")
-
-
--- AWWW
-
-hl.env("AWWW_TRANSITION_FPS", "144")
 
 
 ----------------

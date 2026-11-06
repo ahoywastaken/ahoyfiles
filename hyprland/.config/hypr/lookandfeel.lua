@@ -51,46 +51,80 @@ hl.config({
     },
 })
 
+-- Floating window styling
+hl.window_rule({
+    name = "floating-styling",
+    match = { float = true },
+    rounding = 10,
+    border_size = 1,
+})
+
 -- ============================================================
 -- ANIMATIONS
 -- ============================================================
 
 
+-- ============================================================
+-- Smooth bezier curves
+-- ============================================================
 
+-- Ease-out family (fast start, very soft landing) -> best for things appearing / moving
+hl.curve("silk",         { type = "bezier", points = { { 0.22, 1.00 }, { 0.36, 1.00 } } }) -- easeOutQuint
+hl.curve("glide",        { type = "bezier", points = { { 0.16, 1.00 }, { 0.30, 1.00 } } }) -- easeOutExpo
+hl.curve("velvet",       { type = "bezier", points = { { 0.05, 0.70 }, { 0.10, 1.00 } } }) -- md3 emphasized decel
 
--- Bezier curves
-hl.curve("expressiveFastSpatial",    { type = "bezier", points = { { 0.42, 1.67 }, { 0.21, 0.90 } } })
-hl.curve("expressiveSlowSpatial",    { type = "bezier", points = { { 0.39, 1.29 }, { 0.35, 0.98 } } })
-hl.curve("expressiveDefaultSpatial", { type = "bezier", points = { { 0.38, 1.21 }, { 0.22, 1.00 } } })
-hl.curve("emphasizedDecel",          { type = "bezier", points = { { 0.05, 0.7 },  { 0.1, 1 } } })
-hl.curve("emphasizedAccel",          { type = "bezier", points = { { 0.3, 0 },     { 0.8, 0.15 } } })
-hl.curve("standardDecel",            { type = "bezier", points = { { 0, 0 },       { 0, 1 } } })
-hl.curve("menu_decel",               { type = "bezier", points = { { 0.1, 1 },     { 0, 1 } } })
-hl.curve("menu_accel",               { type = "bezier", points = { { 0.52, 0.03 }, { 0.72, 0.08 } } })
-hl.curve("stall",                    { type = "bezier", points = { { 1, -0.1 },    { 0.7, 0.85 } } })
+-- Ease-in family (slow start, quick exit) -> best for things disappearing
+hl.curve("fadeAway",     { type = "bezier", points = { { 0.32, 0.00 }, { 0.67, 0.00 } } }) -- easeInCubic
+hl.curve("quietExit",    { type = "bezier", points = { { 0.30, 0.00 }, { 0.80, 0.15 } } }) -- md3 emphasized accel
+
+-- Ease-in-out (symmetrical, calm) -> borders, dim, color shifts
+hl.curve("calm",         { type = "bezier", points = { { 0.40, 0.00 }, { 0.20, 1.00 } } }) -- md2 standard
+hl.curve("dreamy",       { type = "bezier", points = { { 0.65, 0.05 }, { 0.36, 1.00 } } }) -- easeInOutCubic
+
+-- Gentle overshoot (tiny bounce, never cartoonish) -> windows & workspaces
+hl.curve("softSpring",   { type = "bezier", points = { { 0.34, 1.25 }, { 0.64, 1.00 } } })
+hl.curve("barelyBounce", { type = "bezier", points = { { 0.30, 1.10 }, { 0.50, 1.00 } } })
+
+-- Real spring physics (alternative to bezier, feels very natural for windows)
+hl.curve("float",        { type = "spring", mass = 1, stiffness = 80, dampening = 14 })
+
+-- Misc
+hl.curve("linear",       { type = "bezier", points = { { 0, 0 }, { 1, 1 } } })
+
+-- ============================================================
+-- Animations (speed is in ds: 1 = 100ms-ish, higher = slower)
+-- ============================================================
+
+hl.animation({ leaf = "global", enabled = true, speed = 5, bezier = "silk" })
 
 -- Windows
-hl.animation({ leaf = "windowsIn",   enabled = true, speed = 3,  bezier = "standardDecel", style = "popin 80%" })
-hl.animation({ leaf = "fadeIn",      enabled = true, speed = 3,  bezier = "emphasizedDecel" })
-hl.animation({ leaf = "windowsOut",  enabled = true, speed = 3,  bezier = "standardDecel", style = "popin 90%" })
-hl.animation({ leaf = "fadeOut",     enabled = true, speed = 2,  bezier = "emphasizedDecel" })
-hl.animation({ leaf = "windowsMove", enabled = true, speed = 3,  bezier = "emphasizedDecel", style = "slide" })
-hl.animation({ leaf = "border",      enabled = true, speed = 10, bezier = "emphasizedDecel" })
+hl.animation({ leaf = "windowsIn",   enabled = true, speed = 4,   bezier = "softSpring", style = "slide bottom 25%" })
+hl.animation({ leaf = "windowsOut",  enabled = true, speed = 2,   bezier = "quietExit",  style = "slide bottom 25%" })
+hl.animation({ leaf = "windowsMove", enabled = true, speed = 4, bezier = "glide",      style = "slide" })
 
--- Layers
-hl.animation({ leaf = "layersIn",  enabled = true, speed = 2.7, bezier = "emphasizedDecel", style = "popin 93%" })
-hl.animation({ leaf = "layersOut", enabled = true, speed = 2.4, bezier = "menu_accel",       style = "popin 94%" })
+-- Borders
+hl.animation({ leaf = "border",      enabled = true, speed = 2,  bezier = "calm" })
+hl.animation({ leaf = "borderangle", enabled = true, speed = 2, bezier = "linear", style = "loop" })
 
 -- Fade
-hl.animation({ leaf = "fadeLayersIn",  enabled = true, speed = 0.5, bezier = "menu_decel" })
-hl.animation({ leaf = "fadeLayersOut", enabled = true, speed = 2.7, bezier = "stall" })
+hl.animation({ leaf = "fadeIn",     enabled = true, speed = 4,   bezier = "velvet" })
+hl.animation({ leaf = "fadeOut",    enabled = true, speed = 3,   bezier = "fadeAway" })
+hl.animation({ leaf = "fadeSwitch", enabled = true, speed = 5,   bezier = "calm" })
+hl.animation({ leaf = "fadeShadow", enabled = true, speed = 5,   bezier = "calm" })
+hl.animation({ leaf = "fadeDim",    enabled = true, speed = 6,   bezier = "dreamy" })
+
+-- Layers (bars, launchers, notifications, menus)
+hl.animation({ leaf = "layersIn",      enabled = true, speed = 4,   bezier = "glide",    style = "popin 92%" })
+hl.animation({ leaf = "layersOut",     enabled = true, speed = 3.5, bezier = "fadeAway", style = "popin 92%" })
+hl.animation({ leaf = "fadeLayersIn",  enabled = true, speed = 3,   bezier = "glide" })
+hl.animation({ leaf = "fadeLayersOut", enabled = true, speed = 3,   bezier = "fadeAway" })
 
 -- Workspaces
-hl.animation({ leaf = "workspaces", enabled = true, speed = 7, bezier = "menu_decel", style = "slide" })
+hl.animation({ leaf = "workspaces",   enabled = true, speed = 4, bezier = "silk", style = "slidefade 20%" })
 
--- Special workspace
-hl.animation({ leaf = "specialWorkspaceIn",  enabled = true, speed = 5, bezier = "expressiveDefaultSpatial", style = "slide -50%" })
-hl.animation({ leaf = "specialWorkspaceOut", enabled = true, speed = 5, bezier = "expressiveDefaultSpatial",  style = "slide -50%" })
+-- Special workspace (scratchpad)
+hl.animation({ leaf = "specialWorkspaceIn",  enabled = true, speed = 4, bezier = "softSpring", style = "slidefade -20%" })
+hl.animation({ leaf = "specialWorkspaceOut", enabled = true, speed = 2, bezier = "quietExit",    style = "slidefade -20%" })
 
 -- Zoom
-hl.animation({ leaf = "zoomFactor", enabled = true, speed = 3, bezier = "standardDecel" })
+hl.animation({ leaf = "zoomFactor", enabled = true, speed = 4, bezier = "glide" })

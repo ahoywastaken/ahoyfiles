@@ -1,0 +1,36 @@
+[general]
+autostart = [
+  "noctalia",
+  "discord",
+  "obs --startreplaybuffer",
+  "sh -c '~/.local/bin/kew-launch'",
+  "keepassxc",
+]
+mod_key = "Super"
+focus_on_activate = true
+xwayland_native_resolution = true
+show_cheatsheet = false
+
+[environment]
+QT_QPA_PLATFORMTHEME = "qt6ct"
+
+[overview]
+zoom = 0.5
+scroll_factor_horizontal = 1.0
+scroll_factor_vertical = 1.0
+background_blur = true
+workspace_wallpaper = true
+shortcuts = true
+shortcut_keys = "1234567890"
+
+[[scratchpad]]
+name = "scratch"
+
+[[scratchpad]]
+name = "obs"
+
+[[scratchpad]]
+name = "music"
+
+[[scratchpad]]
+name = "keepassxc"

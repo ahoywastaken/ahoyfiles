@@ -1,0 +1,57 @@
+# appearance.toml -- layout, decoration, blur, shadow
+[include]
+files = [
+  "/usr/share/umbriel/effects/border/pulse/effect.toml",
+]
+
+[layout]
+mode = "dwindle"
+gap = 6
+
+[layout.struts]
+left = 10
+right = 10
+top = 10
+bottom = 10
+
+[layout.dwindle]
+preserve_split = true
+
+[appearance]
+border_width = 0
+corner_radius = 15
+
+[appearance.blur]
+enabled = true
+optimized = true
+radius = 5
+passes = 3
+
+[appearance.shadow]
+enabled = true
+softness = 20
+offset_x = 0
+offset_y = 2
+
+[colors]
+shadow = "#00000020"   # rgba(00000020)
+
+[effects]
+border = "pulse"
+
+[[window_rule]]
+blur = true
+
+[[window_rule]]
+match.is_focused = false
+opacity = 0.95
+
+[[window_rule]]
+match.is_focused = true
+opacity = 1.0
+
+# Floating window styling
+[[window_rule]]
+match.is_floating = true
+corner_radius = 10
+border_width = 1

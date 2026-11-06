@@ -1,0 +1,13 @@
+[include]
+files = [
+  "general.toml",
+  "outputs.toml",
+  "input.toml",
+  "appearance.toml",
+  "animation.toml",
+  "keybinds.toml",
+  "rules.toml",
+]
+
+[include.optional]
+files = ["noctalia.toml"]

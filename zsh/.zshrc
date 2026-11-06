@@ -67,3 +67,4 @@ eval "$(zoxide init --cmd cd zsh)"
 [[ -o interactive ]] && fastfetch
 
 export PATH=/home/ahoy/.local/bin:$PATH
+export EDITOR=nano

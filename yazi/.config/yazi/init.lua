@@ -1,6 +1,4 @@
 require("full-border"):setup()
-require("age-badge"):setup()
-require("omp"):setup({ config = "/home/ahoy/.config/ohmyposh/ahoy-tokyonightstorm.json" })
 
 require("ffmpeg-stats"):setup({
      -- Which stats should be shown by default upon opening yazi
