@@ -15,7 +15,7 @@
 
 body {
   /* font options */
-  --font: ''; /* change to '' for default discord font */
+  --font: 'GeistMono NF'; /* Noctalia's shell.font_family; the default 'sans-serif' keeps Discord's font */
   --code-font: ''; /* change to '' for default discord font */
   font-weight: 400; /* normal text font weight. DOES NOT AFFECT BOLD TEXT */
 
@@ -77,36 +77,36 @@ body {
   --colors: on; /* off: discord default colors, on: midnight custom colors */
 
   /* text colors */
-  --text-0: #121314; /* text on colored elements */
-  --text-1: #e3e2e3; /* other normally white text */
-  --text-2: #e3e2e3; /* headings and important text */
-  --text-3: #c2c7cb; /* normal text */
-  --text-4: #8c9195; /* icon buttons and channels */
-  --text-5: #42474b; /* muted channels/chats and timestamps */
+  --text-0: #1a2023; /* text on colored elements */
+  --text-1: #f2f2f3; /* other normally white text */
+  --text-2: #f2f2f3; /* headings and important text */
+  --text-3: #afb4b6; /* normal text */
+  --text-4: #606b70; /* icon buttons and channels */
+  --text-5: #5b6c74; /* muted channels/chats and timestamps */
 
   /* background and dark colors */
-  --bg-1: #0d0e0f; /* dark buttons when clicked */
-  --bg-2: #1b1c1d; /* dark buttons */
-  --bg-3: #1f2021; /* spacing, secondary elements */
-  --bg-4: #121314; /* main background color */
-  --hover: #e3e2e315; /* channels and buttons when hovered */
-  --active: #343536; /* channels and buttons when clicked or selected */
-  --active-2: #121314; /* extra state for transparent buttons */
-  --message-hover: #42474b40; /* messages when hovered */
+  --bg-1: #0d1011; /* dark buttons when clicked */
+  --bg-2: #1f2529; /* dark buttons */
+  --bg-3: #222b2f; /* spacing, secondary elements */
+  --bg-4: #1a2023; /* main background color */
+  --hover: #f2f2f315; /* channels and buttons when hovered */
+  --active: #314149; /* channels and buttons when clicked or selected */
+  --active-2: #1a2023; /* extra state for transparent buttons */
+  --message-hover: #212b3040; /* messages when hovered */
 
   /* accent colors */
-  --accent-1: #e4f4ff; /* links and other accent text */
-  --accent-2: #bfd9e9; /* small accent elements */
-  --accent-3: #bec8cf; /* accent buttons */
-  --accent-4: #adb6bd; /* accent buttons when hovered */
-  --accent-5: #bec8cf; /* accent buttons when clicked */
-  --accent-new: #ffb4ab; /* stuff that's normally red like mute/deafen buttons */
+  --accent-1: #81bcda; /* links and other accent text */
+  --accent-2: #226587; /* small accent elements */
+  --accent-3: #8995d2; /* accent buttons */
+  --accent-4: #e0e2eb; /* accent buttons when hovered */
+  --accent-5: #8995d2; /* accent buttons when clicked */
+  --accent-new: #fd4663; /* stuff that's normally red like mute/deafen buttons */
 
-    --mention: linear-gradient(to right, color-mix(in hsl, #bfd9e9, transparent 90%) 40%, transparent); /* background of messages that mention you */
-  --mention-hover: linear-gradient(to right, color-mix(in hsl, #bfd9e9, transparent 95%) 40%, transparent); /* background of messages that mention you when hovered */
+    --mention: linear-gradient(to right, color-mix(in hsl, #226587, transparent 90%) 40%, transparent); /* background of messages that mention you */
+  --mention-hover: linear-gradient(to right, color-mix(in hsl, #226587, transparent 95%) 40%, transparent); /* background of messages that mention you when hovered */
 
-    --reply: linear-gradient(to right, color-mix(in hsl, #e5ceea, transparent 90%) 40%, transparent); /* background of messages that reply to you */
-  --reply-hover: linear-gradient(to right, color-mix(in hsl, #e5ceea, transparent 95%) 40%, transparent); /* background of messages that reply to you when hovered */
+    --reply: linear-gradient(to right, color-mix(in hsl, #472c7d, transparent 90%) 40%, transparent); /* background of messages that reply to you */
+  --reply-hover: linear-gradient(to right, color-mix(in hsl, #472c7d, transparent 95%) 40%, transparent); /* background of messages that reply to you when hovered */
 
   /* status indicator colors */
   --online: var(--green-2); /* change to #43a25a for default */
@@ -151,6 +151,36 @@ body {
   --purple-3: hsl(267deg, 83%, 80%);
   --purple-4: hsl(267deg, 83%, 75%);
   --purple-5: hsl(267deg, 83%, 70%);
+}
+
+/* Code syntax colors. Discord's --text-code-* defaults are dark-theme pastels
+   that lose contrast on Noctalia's light surfaces. Declare them on body (and
+   importantly) so they win whether Discord puts the theme class on html or
+   body. Mixing with --text-1 keeps both light and dark palettes legible. */
+body {
+  --text-code: var(--text-3) !important;
+  --text-code-variable: var(--text-3) !important;
+  --text-code-operator: var(--text-3) !important;
+  --text-code-comment: color-mix(in srgb, var(--text-3) 75%, var(--bg-4)) !important;
+  --text-code-keyword: var(--accent-1) !important;
+  --text-code-section: var(--accent-1) !important;
+  --text-code-link: var(--accent-1) !important;
+  --text-code-bullet: var(--accent-1) !important;
+  --text-code-title: var(--accent-3) !important;
+  --text-code-type: color-mix(in srgb, var(--purple-4) 36%, var(--text-1)) !important;
+  --text-code-string: color-mix(in srgb, var(--green-4) 36%, var(--text-1)) !important;
+  --text-code-regexp: color-mix(in srgb, var(--green-4) 36%, var(--text-1)) !important;
+  --text-code-addition: color-mix(in srgb, var(--green-4) 36%, var(--text-1)) !important;
+  --text-code-number: color-mix(in srgb, var(--yellow-4) 36%, var(--text-1)) !important;
+  --text-code-builtin: color-mix(in srgb, var(--yellow-4) 36%, var(--text-1)) !important;
+  --text-code-decorator: color-mix(in srgb, var(--yellow-4) 36%, var(--text-1)) !important;
+  --text-code-attribute: color-mix(in srgb, var(--blue-4) 36%, var(--text-1)) !important;
+  --text-code-property: color-mix(in srgb, var(--blue-4) 36%, var(--text-1)) !important;
+  --text-code-namespace: color-mix(in srgb, var(--blue-4) 36%, var(--text-1)) !important;
+  --text-code-tag: color-mix(in srgb, var(--red-4) 36%, var(--text-1)) !important;
+  --text-code-error: color-mix(in srgb, var(--red-4) 36%, var(--text-1)) !important;
+  --text-code-deletion: color-mix(in srgb, var(--red-4) 36%, var(--text-1)) !important;
+  --text-code-escape: color-mix(in srgb, var(--purple-4) 36%, var(--text-1)) !important;
 }
 
 /* Dividers (Channel list and messages) */
@@ -367,4 +397,10 @@ body {
 [class*="inviteButton_"]:hover svg path {
     fill: var(--accent-3) !important;
     color: var(--accent-3) !important;
+}
+
+/* Code-block language label uses --text-feedback-positive (a pastel green);
+   match the syntax string color instead. */
+[class*="codeBlockLang"] {
+    color: color-mix(in srgb, var(--green-4) 36%, var(--text-1)) !important;
 }

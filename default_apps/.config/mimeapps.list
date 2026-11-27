@@ -174,3 +174,4 @@ x-scheme-handler/ssh=kitty-open.desktop
 x-scheme-handler/termius=termius.desktop
 x-scheme-handler/jackify=com.jackify.app.desktop
 x-scheme-handler/file=thunar.desktop
+x-scheme-handler/discord-460807638964371468=discord-460807638964371468.desktop

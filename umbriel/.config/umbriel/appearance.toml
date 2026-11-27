@@ -1,9 +1,4 @@
 # appearance.toml -- layout, decoration, blur, shadow
-[include]
-files = [
-  "/usr/share/umbriel/effects/border/pulse/effect.toml",
-]
-
 [layout]
 mode = "dwindle"
 gap = 6
@@ -36,15 +31,12 @@ offset_y = 2
 [colors]
 shadow = "#00000020"   # rgba(00000020)
 
-[effects]
-border = "pulse"
-
 [[window_rule]]
 blur = true
 
 [[window_rule]]
 match.is_focused = false
-opacity = 0.95
+opacity = 0.99
 
 [[window_rule]]
 match.is_focused = true

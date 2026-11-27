@@ -9,7 +9,7 @@
 
 /* --- BASE VARIABLES --- */
 body {
-  --font: '';
+  --font: 'GeistMono NF'; /* Noctalia's shell.font_family; the default 'sans-serif' keeps Discord's font */
   --code-font: '';
   font-weight: 400;
   letter-spacing: normal;
@@ -46,27 +46,27 @@ body {
   --radius-xxl: 0px !important;
   --radius-round: 0px !important;
 
-  --text-0: #121314;
-  --text-1: #e3e2e3;
-  --text-2: color-mix(in srgb, #e3e2e3 90%, transparent);
-  --text-3: color-mix(in srgb, #e3e2e3 75%, transparent);
-  --text-4: color-mix(in srgb, #e3e2e3 60%, transparent);
-  --text-5: color-mix(in srgb, #e3e2e3 45%, transparent);
+  --text-0: #1a2023;
+  --text-1: #f2f2f3;
+  --text-2: color-mix(in srgb, #f2f2f3 90%, transparent);
+  --text-3: color-mix(in srgb, #f2f2f3 75%, transparent);
+  --text-4: color-mix(in srgb, #f2f2f3 60%, transparent);
+  --text-5: color-mix(in srgb, #f2f2f3 45%, transparent);
 
-  --bg-1: #121314;
-  --bg-2: #42474b;
-  --bg-3: #42474b;
-  --bg-4: #121314;
+  --bg-1: #1a2023;
+  --bg-2: #212b30;
+  --bg-3: #212b30;
+  --bg-4: #1a2023;
 
-  --hover: #42474b;
-  --active: #42474b;
-  --message-hover: #42474b;
+  --hover: #212b30;
+  --active: #212b30;
+  --message-hover: #212b30;
 
-  --accent-1: #e4f4ff;
+  --accent-1: #81bcda;
   --accent-2: var(--accent-1);
-  --accent-3: #bec8cf;
-  --accent-4: #42474b;
-  --accent-5: #feecff;
+  --accent-3: #8995d2;
+  --accent-4: #212b30;
+  --accent-5: #a38dce;
   --accent-6: var(--accent-1);
 
   --border-light: color-mix(in srgb, var(--accent-1) 10%, transparent);
@@ -80,11 +80,11 @@ body {
   --list-active: var(--accent-1);
   --pill-active: var(--accent-1);
 
-  --online: #e4f4ff;
-  --idle: #feecff;
-  --dnd: #ffb4ab;
-  --streaming: #bec8cf;
-  --offline: #8c9195;
+  --online: #81bcda;
+  --idle: #a38dce;
+  --dnd: #fd4663;
+  --streaming: #8995d2;
+  --offline: #606b70;
 }
 
 /* --- GLOBAL RESET --- */
@@ -292,13 +292,13 @@ body {
 
 /* --- CHANNELS LIST --- */
 [class*="link_"] * {
-  color: #e3e2e3 !important;
+  color: #f2f2f3 !important;
   opacity: 0.65 !important;
 }
 
 [class*="modeUnread_"] [class*="link_"] *,
 [class*="modeUnreadImportant_"] [class*="link_"] * {
-  color: #e3e2e3 !important;
+  color: #f2f2f3 !important;
   opacity: 1 !important;
 }
 
@@ -308,24 +308,24 @@ body {
 }
 
 [class*="modeSelected_"] [class*="link_"] * {
-  color: #e3e2e3 !important;
+  color: #f2f2f3 !important;
   opacity: 1 !important;
 }
 
 [class*="modeMuted_"] [class*="link_"] * {
-  color: #e3e2e3 !important;
+  color: #f2f2f3 !important;
   opacity: 0.30 !important;
 }
 
 /* --- DIRECT MESSAGES --- */
 [class*="privateChannels_"] [class*="channel_"] * {
-  color: #e3e2e3 !important;
+  color: #f2f2f3 !important;
   opacity: 0.95 !important;
 }
 
 [class*="privateChannels_"] [class*="selected_"] *,
 [class*="privateChannels_"] [class*="channel_"]:hover * {
-  color: #e3e2e3 !important;
+  color: #f2f2f3 !important;
   opacity: 1 !important;
 }
 
@@ -363,4 +363,43 @@ body {
   background-color: var(--accent-1) !important;
   width: 4px !important;
   border-radius: 0px !important;
+}
+
+/* --- CODE BLOCKS --- */
+/* Discord's --text-code-* defaults are dark-theme pastels, and its code
+   surface is not remapped. Theme both, blending syntax hues toward --text-1
+   so the same rules work for light and dark palettes. */
+body {
+  --background-code: var(--bg-2) !important;
+  --text-code: var(--text-2) !important;
+  --text-code-variable: var(--text-2) !important;
+  --text-code-operator: var(--text-3) !important;
+  --text-code-comment: color-mix(in srgb, var(--text-1) 70%, var(--bg-2)) !important;
+  --text-code-keyword: color-mix(in srgb, var(--accent-1) 75%, var(--text-1)) !important;
+  --text-code-section: color-mix(in srgb, var(--accent-1) 75%, var(--text-1)) !important;
+  --text-code-link: color-mix(in srgb, var(--accent-1) 75%, var(--text-1)) !important;
+  --text-code-bullet: color-mix(in srgb, var(--accent-1) 75%, var(--text-1)) !important;
+  --text-code-title: color-mix(in srgb, var(--accent-3) 75%, var(--text-1)) !important;
+  --text-code-type: color-mix(in srgb, var(--accent-5) 70%, var(--text-1)) !important;
+  --text-code-string: color-mix(in srgb, hsl(105deg, 48%, 67%) 28%, var(--text-1)) !important;
+  --text-code-regexp: color-mix(in srgb, hsl(105deg, 48%, 67%) 28%, var(--text-1)) !important;
+  --text-code-addition: color-mix(in srgb, hsl(105deg, 48%, 67%) 28%, var(--text-1)) !important;
+  --text-code-number: color-mix(in srgb, hsl(40deg, 70%, 73%) 28%, var(--text-1)) !important;
+  --text-code-builtin: color-mix(in srgb, hsl(40deg, 70%, 73%) 28%, var(--text-1)) !important;
+  --text-code-decorator: color-mix(in srgb, hsl(40deg, 70%, 73%) 28%, var(--text-1)) !important;
+  --text-code-attribute: color-mix(in srgb, hsl(199deg, 66%, 64%) 28%, var(--text-1)) !important;
+  --text-code-property: color-mix(in srgb, hsl(199deg, 66%, 64%) 28%, var(--text-1)) !important;
+  --text-code-namespace: color-mix(in srgb, hsl(199deg, 66%, 64%) 28%, var(--text-1)) !important;
+  --text-code-tag: color-mix(in srgb, hsl(351deg, 74%, 68%) 28%, var(--text-1)) !important;
+  --text-code-error: color-mix(in srgb, hsl(351deg, 74%, 68%) 28%, var(--text-1)) !important;
+  --text-code-deletion: color-mix(in srgb, hsl(351deg, 74%, 68%) 28%, var(--text-1)) !important;
+  --text-code-escape: color-mix(in srgb, hsl(267deg, 83%, 75%) 28%, var(--text-1)) !important;
+}
+
+.hljs {
+  background: var(--bg-2) !important;
+}
+
+[class*="codeBlockLang"] {
+  color: color-mix(in srgb, hsl(105deg, 48%, 67%) 28%, var(--text-1)) !important;
 }
