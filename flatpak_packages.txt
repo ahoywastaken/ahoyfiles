@@ -1,12 +1,6 @@
+com.epicgames.launcher
 com.vysp3r.ProtonPlus
 io.github.diegopvlk.Cine
-io.github.shonubot.Spruce
-io.github.vikdevelop.SaveDesktop
-io.github.wartybix.Constrict
-io.gitlab.adhami3310.Converter
-moe.launcher.an-anime-game-launcher
-moe.launcher.sleepy-launcher
 moe.launcher.the-honkers-railway-launcher
 org.avidemux.Avidemux
-org.freedesktop.Piper
 sh.ppy.osu
