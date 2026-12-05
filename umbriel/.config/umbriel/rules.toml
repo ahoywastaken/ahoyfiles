@@ -30,6 +30,10 @@ match.app_id = '^org\.gnome\.Loupe$'
 default_floating = true
 
 [[window_rule]]
+match.app_id = 'luciole'
+default_floating = true
+
+[[window_rule]]
 match.app_id = 'kitty'
 default_floating = true
 default_floating_size_px = { width = 760, height = 480 }
@@ -67,13 +71,9 @@ match.app_id = '^(dev\.)?(noctalia\.Noctalia)$'
 default_floating = true
 default_floating_size = { width = 0.7, height = 0.7 }
 
-# Thunar. NOTE: centered instead of cursor-relative.
 [[window_rule]]
-match.app_id = '^(thunar)$'
-match.title = '^.*\s-\sThunar$'
+match.title = 'Little Zen'
 default_floating = true
-default_floating_size_px = { width = 1300, height = 800 }
-default_position = { x = 0, y = 0, anchor = "center" }
 
 # ============================================================
 # Special workspaces -> scratchpads (hidden on open, like no_initial_focus)
@@ -206,14 +206,7 @@ default_floating_size_px = { width = 404, height = 642 }
 default_position = { x = 80, y = -331, anchor = "left" }
 
 [[window_rule]]
-match.app_id = '^com\.github\.th-ch\.youtube-music$'
-default_scratchpad = "music"
-default_floating = true
-default_floating_size_px = { width = 1000, height = 642 }
-default_position = { x = 80, y = 331, anchor = "left" }
-
-[[window_rule]]
-match.app_id = '^limusic-app$'
+match.app_id = '^meiro$'
 default_scratchpad = "music"
 default_floating = true
 default_floating_size_px = { width = 1000, height = 642 }
@@ -242,7 +235,6 @@ match.title = [
 ]
 default_floating = true
 
-# hyprland-share-picker is dropped (not used under Umbriel).
 [[window_rule]]
 match.app_id = ['^([Xx]dg-desktop-portal-gtk)$', '^(.*dialog.*)$']
 default_floating = true

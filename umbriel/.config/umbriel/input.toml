@@ -15,7 +15,9 @@ natural_scroll = false
 follows_mouse = "always"
 
 [input.cursor]
-theme = "Bibata-Modern-Classic"
+hardware_cursor = false
+theme = "miku-cursor-linux"
+#theme = "Bibata-Modern-Classic"
 size = 24
 
 [input.tablet]

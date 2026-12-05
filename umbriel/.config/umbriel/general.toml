@@ -3,7 +3,8 @@ autostart = [
   "noctalia",
   "discord",
   "obs --startreplaybuffer",
-  "sh -c '~/.local/bin/kew-launch'",
+  "gtk-launch meiro",
+  #"sh -c '~/.local/bin/kew-launch'",
   "keepassxc",
 ]
 mod_key = "Super"
@@ -34,3 +35,4 @@ name = "music"
 
 [[scratchpad]]
 name = "keepassxc"
+

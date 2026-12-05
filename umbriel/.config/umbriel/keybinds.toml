@@ -8,7 +8,8 @@
 "Mod+T"             = { action = "spawn kitty", repeat = false }
 "Alt+Space"         = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 "Ctrl+Alt+Z"        = { action = "spawn zen-browser", repeat = false }
-"Mod+E"             = { action = "spawn kitty -1 env EDITOR=nano yazi", repeat = false }
+# Yazi "Mod+E"             = { action = "spawn kitty -1 env EDITOR=nano yazi", repeat = false }
+"Mod+E"             = { action = "spawn luciole", repeat = false }
 "Ctrl+Shift+Escape" = { action = "spawn missioncenter", repeat = false }
 
 # Window actions
