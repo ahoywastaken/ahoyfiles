@@ -5,39 +5,60 @@ ui_scale = 1.1500000096857548
 enable_overdrive = true
 enable_sounds = true
 sound_theme = "ahoysounds"
-sound_volume = 0.40000000000000002
+sound_volume = 0.4
 
 [bar]
-order = [ "default", "empty", "empty-1", "empty-2", "empty-3" ]
+order = [ "default", "empty", "empty-1", "empty-2", "empty-3", "bar" ]
+
+    [bar.bar]
+    center = [ "workspaces" ]
+    enabled = true
+    end = []
+    margin_ends = "35%"
+    reserve_space = false
+    smart_auto_hide = true
+    start = []
+
+        [bar.bar.monitor.DP-1]
+        margin_ends = 550
+        margin_opposite_edge = 15
+        panel_overlap = -2
+        position = "left"
+        radius = 80
+        thickness = 40
+
+        [bar.bar.monitor.DP-2]
+        position = "left"
 
     [bar.default]
-    background_opacity = 0.59999998658895493
+    background_opacity = 0.5999999865889549
     center = [ "clock" ]
     end = [ "media", "tray", "notifications", "volume", "battery" ]
-    font_family = "JetBrainsMono NF"
+    font_family = "GeistMono NF"
     font_weight = 400
     padding = 20
-    radius = 80
+    radius = 0
     scale = 1.300000011920929
     thickness = 40
     widget_spacing = 12
 
         [bar.default.monitor.DP-1]
-        background_opacity = 0.99999997764825821
-        center = [ "group:g1", "group:g2" ]
-        end = [ "media", "audio_visualizer", "tray", "notifications", "volume", "session" ]
+        background_opacity = 0.9999999776482582
+        center = [ "group:g1", "group:g2", "group:g3" ]
+        end = [ "cmd-runner", "bar", "tray", "notifications", "volume", "session" ]
         margin_ends = 0
         panel_overlap = 0
-        position = "left"
+        position = "bottom"
         radius_bottom_left = 0
         radius_top_left = 0
         scale = 1.5000000149011612
         start = [ "launcher", "workspaces", "taskbar" ]
-        thickness = 50
+        thickness = 45
 
             [[bar.default.monitor.DP-1.capsule_group]]
             accordion = false
             accordion_direction = "end"
+            border_width = 1.0
             enabled = true
             fill = "surface_container"
             id = "g1"
@@ -49,6 +70,7 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3" ]
             [[bar.default.monitor.DP-1.capsule_group]]
             accordion = false
             accordion_direction = "end"
+            border_width = 1.0
             enabled = true
             fill = "surface_container"
             id = "g2"
@@ -56,8 +78,19 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3" ]
             opacity = 1.0
             padding = 6.0
 
+            [[bar.default.monitor.DP-1.capsule_group]]
+            accordion = false
+            accordion_direction = "end"
+            border_width = 1.0
+            enabled = true
+            fill = "surface_container"
+            id = "g3"
+            members = [ "media", "audio_visualizer", "volume" ]
+            opacity = 1.0
+            padding = 6.0
+
         [bar.default.monitor.DP-2]
-        background_opacity = 0.99999997764825821
+        background_opacity = 0.9999999776482582
         center = [ "clock" ]
         end = [ "group:g2", "tray", "notifications", "volume", "battery", "summary" ]
         margin_ends = 0
@@ -102,9 +135,15 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3" ]
     enabled = true
     end = []
     margin_ends = 0
-    position = "bottom"
+    position = "left"
     start = []
     thickness = 10
+
+        [bar.empty-2.monitor.DP-1]
+        center = []
+
+        [bar.empty-2.monitor.DP-2]
+        position = "bottom"
 
     [bar.empty-3]
     center = []
@@ -116,6 +155,7 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3" ]
     thickness = 10
 
         [bar.empty-3.monitor.DP-1]
+        center = []
         enabled = false
 
 [brightness]
@@ -209,7 +249,7 @@ widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-000000000000
 
 [dock]
 auto_hide = true
-background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 enabled = false
 launcher_icon = "flower"
 launcher_position = "start"
@@ -251,7 +291,7 @@ validate = [ "Return", "KP_Enter", "space" ]
 auto_locate = true
 
 [lockscreen]
-blur_intensity = 0.79999998211860657
+blur_intensity = 0.7999999821186066
 fingerprint = false
 grace_period_seconds = 15
 tint_intensity = 0.24999999441206455
@@ -290,7 +330,7 @@ widget_order = [
         background_opacity = 0.0
         background_radius = 12.0
         center_password_text = false
-        input_opacity = 0.14999999999999999
+        input_opacity = 0.15
         input_radius = 32.0
         layout = "compact"
         show_caps_lock = true
@@ -317,7 +357,7 @@ widget_order = [
         background_opacity = 0.0
         background_radius = 12.0
         center_password_text = false
-        input_opacity = 0.14999999999999999
+        input_opacity = 0.15
         input_radius = 32.0
         layout = "regular"
         show_caps_lock = true
@@ -427,15 +467,24 @@ widget_order = [
         shadow = true
 
 [notification]
-background_opacity = 0.74999998323619366
+background_opacity = 0.7499999832361937
 layer = "overlay"
 position = "top_center"
 
 [osd]
-background_opacity = 0.59999998658895493
+background_opacity = 0.5999999865889549
 
 [plugin_settings."0lucasmatheus/awwwall"]
 filter = "Lanczos3"
+
+[plugin_settings."ayagmar/obs-control"]
+controls_placement = "attached"
+
+[plugin_settings."lowcache/dropkitty"]
+edge_v = "left"
+kitty_conf = "/home/ahoy/ahoyfiles/kitty/.config/kitty/kitty.conf"
+opacity = 1.0
+orientation = "portrait"
 
 [plugin_settings."noctalia/mpvpaper"]
 mpv_options = ""
@@ -447,7 +496,7 @@ fps_cap = "60"
 video_directory = "/home/ahoy/Pictures/wallpapers"
 
 [plugins]
-enabled = []
+enabled = [ "yuuto/calculator", "nocode-96/cmd-runner" ]
 
     [[plugins.source]]
     kind = "git"
@@ -466,7 +515,7 @@ button_borders = false
 card_borders = false
 clipboard_history_max_entries = 50
 corner_radius_scale = 1.5000000223517418
-font_family = "JetBrainsMono NF"
+font_family = "GeistMono NF"
 password_style = "random"
 polkit_agent = true
 popup_borders = false
@@ -477,7 +526,7 @@ umbriel_overview_close_on_launch_enabled = true
 umbriel_overview_type_to_launch_enabled = true
 
     [shell.animation]
-    speed = 0.85000001266598701
+    speed = 0.5000000074505806
 
     [shell.greeter_sync]
     auto_sync = true
@@ -565,15 +614,14 @@ builtin = "Noctalia"
 community_palette = "Kanagawa Dragon"
 mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "soft"
 
     [theme.templates]
-    builtin_ids = [ "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt", "umbriel" ]
+    builtin_ids = [ "gtk3", "gtk4", "hyprland", "kitty", "luciole", "qt", "umbriel" ]
     community_ids = [
-        "pear-desktop",
-        "ytm-player",
+        "meiro",
+        "zen-browser",
         "discord",
-        "micro",
         "obsidian",
         "vscode",
         "heroiclauncher",
@@ -591,7 +639,7 @@ wallpaper_scheme = "m3-content"
 [wallpaper]
 directory = "~/Pictures/wallpapers"
 edge_smoothness = 0.0
-transition = [ "disc", "golden", "melt", "pixel", "stripes", "vortex", "wipe" ]
+transition = [ "disc", "golden", "honeycomb", "melt", "pixel", "stripes", "vortex", "wipe" ]
 transition_on_startup = true
 
     [wallpaper.automation]
@@ -600,22 +648,25 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/ahoy/Pictures/wallpapers/games/102014101_p0.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/vt5j396hhfb61.jpg"
 
     [wallpaper.last]
-    path = "/home/ahoy/Pictures/wallpapers/games/102014101_p0.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/vt5j396hhfb61.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/ahoy/Pictures/wallpapers/games/102014101_p0.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/vt5j396hhfb61.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/ahoy/Pictures/wallpapers/games/102014101_p0.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/sceneries/vt5j396hhfb61.jpg"
 
     [wallpaper.monitors.DP-3]
     path = "/home/ahoy/Pictures/wallpapers/sceneries/wallhaven-d8dokj.jpg"
 
 [widget.audio_visualizer]
 width = 80
+
+[widget.bar]
+type = "yuuto/calculator:bar"
 
 [widget.bluetooth]
 enabled = false
@@ -628,6 +679,10 @@ enabled = false
 
 [widget.clock]
 interactive = false
+
+[widget.cmd-runner]
+show_label = false
+type = "nocode-96/cmd-runner:cmd-runner"
 
 [widget.control-center]
 enabled = true
@@ -652,6 +707,15 @@ scroll_step = 1
 
 [widget.launcher]
 glyph = "flower"
+
+[widget.media]
+art_size = 20
+hide_when_no_media = true
+peek = true
+peek_delay_ms = 50
+rotate_album_art = true
+show_progress = true
+title_scroll = "always"
 
 [widget.mpvpaper]
 type = "noctalia/mpvpaper:mpvpaper"
@@ -682,13 +746,23 @@ stat = "gpu_temp"
 
 [widget.tray]
 enabled = true
+hidden = [ "obs", "discord" ]
+
+[widget.volume]
+show_tooltip = false
+
+    [widget.volume.actions]
+    left = "none"
+    scroll_down = "exec noctalia msg media volume-down"
+    scroll_up = "exec noctalia msg media volume-up"
 
 [widget.workspaces]
 active_pill_size = 2.0
-capsule = true
+capsule = false
 font_family = "Noto Sans CJK JP Medium"
 hide_when_empty = true
 label_source = "name"
 labels_only_when_occupied = true
-pill_scale = 0.75
+pill_scale = 1.0
+scale = 1.1
 show_labels = true

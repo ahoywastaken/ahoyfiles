@@ -1,0 +1,8 @@
+id = "me/media-volume"
+name = "Media Volume"
+version = "1.0.0"
+plugin_api = 3
+
+[[widget]]
+id = "volume"
+entry = "widget.luau"
