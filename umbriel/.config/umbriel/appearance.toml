@@ -1,12 +1,4 @@
 # appearance.toml -- layout, decoration, blur, shadow
-[include]
-files = [
-    "shaders/community/border/flowering-vine/effect.toml"
-    ]
-
-[effects]
-# border = "flowering-vine"
-
 [layout]
 mode = "dwindle"
 gap = 6
