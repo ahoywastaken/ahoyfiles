@@ -14,7 +14,7 @@ workspaces = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "�
 mode = "1920x1080@144"
 scale = 1.0
 vrr = "disabled"
-workspaces = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"]
+workspaces = ["一 ", "二 ", "三 ", "四 ", "五 ", "六 ", "七 ", "八 ", "九 ", "十 "]
 
 [workspaces]
 back_and_forth = true   # pressing Mod+G again (or Mod+<n> on the active one) returns to the previous workspace
