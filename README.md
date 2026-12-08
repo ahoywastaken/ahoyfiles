@@ -18,6 +18,12 @@ sudo pacman -S git stow
 sudo pacman -S kitty zsh fastfetch
 ```
 
+### zsh Requirements
+
+```
+paru -S oh-my-posh-bin
+```
+
 ### Window manager (choose one)
 
 Hyprland
@@ -55,8 +61,3 @@ $ ./stow_install.sh {pkgs}
 ```
 (This will backup overwritten files in your home directory)
 
-### zsh Requirements
-
-```
-curl -s https://ohmyposh.dev/install.sh | bash -s -- -d ~/.local/bin
-```
