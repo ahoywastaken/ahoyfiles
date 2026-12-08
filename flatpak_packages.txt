@@ -1,6 +1,0 @@
-com.epicgames.launcher
-com.vysp3r.ProtonPlus
-io.github.diegopvlk.Cine
-moe.launcher.the-honkers-railway-launcher
-org.avidemux.Avidemux
-sh.ppy.osu
