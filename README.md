@@ -4,41 +4,56 @@ This directory contains the dotfiles for my system
 
 ## Requirements
 
-Ensure you have the following installed on your system
+Ensure you have the following installed on your system  :
 
-### Git
-
-```
-pacman -S git
-```
-
-### Stow
+### Git and Stow
 
 ```
-pacman -S stow
+sudo pacman -S git stow
+```
+
+### Apps
+
+```
+sudo pacman -S kitty zsh fastfetch
+```
+
+### Window manager (choose one)
+
+Hyprland
+
+```
+sudo pacman -S hyprland
+```
+
+or Umbriel
+
+```
+sudo pacman -S umbriel
 ```
 
 ## Installation
 
-First, check out the dotfiles repo in your $HOME directory using git
+First, clone the repo in your home directory :
 
 ```
-$ git clone git@github.com/ahoywastaken/ahoyfiles.git
+$ cd ~
+$ git clone https://github.com/ahoywastaken/ahoyfiles.git
 $ cd ahoyfiles
 ```
 
-then use GNU stow to create symlinks
+then use stow to create symlinks :
 
 ```
-$ stow {pkg}
+$ stow {pkgs}
 ```
 
-If you have conflicts use : 
+If you have conflicts use :
+
 ```
 $ ./stow_install.sh {pkgs}
 ```
-
-(This will backup overwritten files in your $HOME directory)
+(This will backup overwritten files in your home directory)
 
 ### zsh Requirements
 
