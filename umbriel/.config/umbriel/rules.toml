@@ -1,8 +1,3 @@
-# rules.toml -- layer rules and window rules (later rules win when two set the same field)
-# Not ported: the two xwayland no_focus rules (Umbriel already keeps focus off X11
-# notifications/popups), suppress_event maximize (no equivalent), and `negative:` matching
-# (Umbriel has no negation; see the codium/Heroic notes).
-
 # ============================================================
 # Layer rules
 # ============================================================
@@ -127,9 +122,6 @@ default_workspace = "GAME"
 default_output = "DP-1"
 default_focused = true
 
-# Fullscreen + no decorations for game windows.
-# NOTE: `content = "game"` can't be forced (Umbriel only *matches* content type) and
-# initial_title doesn't exist, so the title is matched instead.
 [[window_rule]]
 match.app_id = '^(steam_app.*|gamescope)$'
 match.title = '^(.+)$'

@@ -15,6 +15,7 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3", "bar" ]
     enabled = true
     end = []
     margin_ends = "35%"
+    position = "left"
     reserve_space = false
     smart_auto_hide = true
     start = []
@@ -44,12 +45,12 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3", "bar" ]
         center = [ "group:g1", "group:g2", "group:g3" ]
         end = [ "cmd-runner", "bar", "tray", "notifications", "volume", "session" ]
         margin_ends = 0
-        panel_overlap = 0
+        panel_overlap = -2
         position = "bottom"
         radius_bottom_left = 0
         radius_top_left = 0
         scale = 1.5000000149011612
-        start = [ "launcher", "workspaces", "taskbar" ]
+        start = [ "launcher", "taskbar" ]
         thickness = 45
 
             [[bar.default.monitor.DP-1.capsule_group]]
@@ -82,7 +83,7 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3", "bar" ]
             enabled = true
             fill = "surface_container"
             id = "g3"
-            members = [ "media", "audio_visualizer", "volume" ]
+            members = [ "media", "audio_visualizer", "volume_2" ]
             opacity = 1.0
             padding = 6.0
 
@@ -91,7 +92,9 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3", "bar" ]
         center = [ "clock" ]
         end = [ "group:g2", "tray", "notifications", "volume", "battery", "summary" ]
         margin_ends = 0
-        start = [ "launcher", "wallpaper", "workspaces", "input_volume" ]
+        panel_overlap = -2
+        radius = 80
+        start = [ "launcher", "group:g1", "input_volume" ]
         thickness = 33
 
             [[bar.default.monitor.DP-2.capsule_group]]
@@ -102,6 +105,17 @@ order = [ "default", "empty", "empty-1", "empty-2", "empty-3", "bar" ]
             fill = "surface_container"
             id = "g2"
             members = [ "sysmon", "temp", "ram" ]
+            opacity = 1.0
+            padding = 6.0
+
+            [[bar.default.monitor.DP-2.capsule_group]]
+            accordion = false
+            accordion_direction = "end"
+            border_width = 1.0
+            enabled = true
+            fill = "surface_container"
+            id = "g1"
+            members = [ "media", "audio_visualizer", "volume_3" ]
             opacity = 1.0
             padding = 6.0
 
@@ -493,7 +507,7 @@ fps_cap = "60"
 video_directory = "/home/ahoy/Pictures/wallpapers"
 
 [plugins]
-enabled = [ "yuuto/calculator", "nocode-96/cmd-runner" ]
+enabled = [ "yuuto/calculator", "nocode-96/cmd-runner", "me/media-volume" ]
 
     [[plugins.source]]
     kind = "git"
@@ -602,6 +616,9 @@ umbriel_overview_type_to_launch_enabled = true
         shortcut = "5"
         variant = "destructive"
 
+    [shell.window_switcher]
+    style = "grid"
+
 [system.monitor]
 gpu_poll_seconds = 2
 gpu_temp_activity_threshold = 65
@@ -645,16 +662,16 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/ahoy/Pictures/wallpapers/sceneries/vt5j396hhfb61.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/games/102014101_p0.jpg"
 
     [wallpaper.last]
-    path = "/home/ahoy/Pictures/wallpapers/sceneries/vt5j396hhfb61.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/games/102014101_p0.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/ahoy/Pictures/wallpapers/sceneries/vt5j396hhfb61.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/games/102014101_p0.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/ahoy/Pictures/wallpapers/sceneries/vt5j396hhfb61.jpg"
+    path = "/home/ahoy/Pictures/wallpapers/games/102014101_p0.jpg"
 
     [wallpaper.monitors.DP-3]
     path = "/home/ahoy/Pictures/wallpapers/sceneries/wallhaven-d8dokj.jpg"
@@ -697,6 +714,7 @@ type = "custom_button"
 
 [widget.date]
 font_family = "JetBrainsMono NF"
+format = "{: %d-%m}"
 vertical_format = "{: %d %m}"
 
 [widget.input_volume]
@@ -738,6 +756,20 @@ stat = "gpu_temp"
 [widget.tray]
 enabled = true
 hidden = [ "obs", "discord" ]
+
+[widget.volume]
+show_tooltip = false
+
+    [widget.volume.actions]
+    scroll_down = "volume-down"
+    scroll_up = "volume-up"
+
+[widget.volume_2]
+show_glyph = false
+type = "me/media-volume:volume"
+
+[widget.volume_3]
+type = "me/media-volume:volume"
 
 [widget.workspaces]
 active_pill_size = 2.0
