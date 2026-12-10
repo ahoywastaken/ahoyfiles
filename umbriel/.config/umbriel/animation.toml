@@ -58,7 +58,6 @@ style = "slide"
 duration_ms = 400
 curve = "silk"
 
-
 [animation.scratchpad]
 enabled = true
 duration_ms = 400
@@ -68,4 +67,3 @@ blur = true
 
 [animation.layers]
 enabled = false
-

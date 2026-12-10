@@ -8,9 +8,6 @@ variant = "intl"
 [input.mouse]
 sensitivity = 0.0
 
-[input.touchpad]
-natural_scroll = false
-
 [input.focus]
 follows_mouse = "always"
 

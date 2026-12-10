@@ -3,6 +3,7 @@ files = [
   "general.toml",
   "outputs.toml",
   "input.toml",
+  "workspaces.toml",
   "appearance.toml",
   "animation.toml",
   "keybinds.toml",

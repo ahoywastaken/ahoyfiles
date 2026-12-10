@@ -1,6 +1,6 @@
 # The ahoyfiles
 
-This directory contains the dotfiles for my system
+This repo contains the dotfiles for my system
 
 ## Requirements
 

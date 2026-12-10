@@ -1,122 +1,130 @@
 [keybinds]
-# Power menu
-"Ctrl+Alt+Delete" = { action = "spawn noctalia msg panel-toggle launcher /session", repeat = false }
-"Mod+L"           = { action = "spawn noctalia msg session lock", repeat = false }
-"XF86PowerOff"    = { action = "spawn noctalia msg panel-toggle session", allow_when_locked = true, repeat = false }
+# ── System ──────────────────────────────────────────────
+"Mod+Shift+R" = { action = "config-reload", repeat = false }
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Shift+C" = { action = "cheatsheet-toggle", repeat = false }
+"Mod+Shift+Return" = { action = "workspace-set-layout toggle scrolling dwindle", repeat = false }
 
-# Apps
-"Mod+T"             = { action = "spawn kitty", repeat = false }
-"Alt+Space"         = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
-"Ctrl+Alt+Z"        = { action = "spawn zen-browser", repeat = false }
-# Yazi "Mod+E"             = { action = "spawn kitty -1 env EDITOR=nano yazi", repeat = false }
-"Mod+E"             = { action = "spawn luciole", repeat = false }
+# ── Power Menu ──────────────────────────────────────────
+"Ctrl+Alt+Delete" = { action = "spawn noctalia msg panel-toggle launcher /session", repeat = false }
+"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
+"XF86PowerOff" = { action = "spawn noctalia msg panel-toggle session", allow_when_locked = true, repeat = false }
+
+# ── Apps (repeat=false for launchers) ───────────────────
+"Mod+T" = { action = "spawn kitty", repeat = false }
+"Alt+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Ctrl+Alt+Z" = { action = "spawn zen-browser", repeat = false }
+"Mod+E" = { action = "spawn luciole", repeat = false }
 "Ctrl+Shift+Escape" = { action = "spawn missioncenter", repeat = false }
 
-# Window actions
-"Mod+Q"       = { action = "window-close", repeat = false }
-"Mod+Shift+Q" = { action = "window-kill", repeat = false }
-"Mod+V"       = { action = "window-toggle-floating", repeat = false }
-
-# Screenshot
-"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
-# Noctalia panels
+# ── Noctalia Panels ─────────────────────────────────────
 "Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
 "Mod+S" = { action = "spawn noctalia msg settings-toggle", repeat = false }
 
-# Reload config
-"Mod+Shift+R" = { action = "config-reload", repeat = false }
+# ── Media ───────────────────────────────────────────────
+"Mod+End" = { action = "spawn noctalia msg media toggle", repeat = false }
+"Mod+Page_Up" = { action = "spawn noctalia msg media previous", repeat = false }
+"Mod+Page_Down" = { action = "spawn noctalia msg media next", repeat = false }
 
+# ── Window Management ───────────────────────────────────
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+Q" = { action = "window-kill", repeat = false }
+"Mod+V" = { action = "window-toggle-floating", repeat = false }
+"Mod+D" = { action = "window-toggle-maximize", repeat = false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
 
+# Window focus
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+
+# Window move
+"Mod+Shift+Left" = "window-move-left"
+"Mod+Shift+Right" = "window-move-right"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Down" = "window-move-down"
+
+# ── Window Switcher ─────────────────────────────────────
+"Alt+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
+"Mod+Shift+D" = { action = "overview-toggle", repeat = false }
+"Mod+Shift+P" = { action = "overview-toggle spread", repeat = false }
+
+# ── Scratchpads ─────────────────────────────────────────
+"Mod+Shift+U" = { action = "window-move-to-scratchpad scratch", repeat = false }
+"Mod+U" = { action = "scratchpad-toggle scratch", repeat = false }
+"Mod+Shift+O" = { action = "window-move-to-scratchpad obs", repeat = false }
+"Mod+O" = { action = "scratchpad-toggle obs", repeat = false }
+"Mod+Shift+M" = { action = "window-move-to-scratchpad music", repeat = false }
+"Mod+M" = { action = "scratchpad-toggle music", repeat = false }
+"Mod+K" = { action = "scratchpad-toggle keepassxc", repeat = false }
+
+# ── Workspaces ──────────────────────────────────────────
+
+# Gaming workspace
+"Mod+G" = { action = "workspace-switch GAME", repeat = false }
+"Mod+Shift+G" = { action = "window-move-to-workspace GAME", repeat = false }
+
+# Switch to workspace (key 0 = workspace 10)
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+0" = "workspace-switch --index 10"
+
+# Move window to workspace
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+"Mod+Shift+6" = "window-move-to-workspace --index 6"
+"Mod+Shift+7" = "window-move-to-workspace --index 7"
+"Mod+Shift+8" = "window-move-to-workspace --index 8"
+"Mod+Shift+9" = "window-move-to-workspace --index 9"
+"Mod+Shift+0" = "window-move-to-workspace --index 10"
+
+# Move window to workspace (silent, stay on current)
+"Mod+Ctrl+1" = "window-move-to-workspace-silent --index 1"
+"Mod+Ctrl+2" = "window-move-to-workspace-silent --index 2"
+"Mod+Ctrl+3" = "window-move-to-workspace-silent --index 3"
+"Mod+Ctrl+4" = "window-move-to-workspace-silent --index 4"
+"Mod+Ctrl+5" = "window-move-to-workspace-silent --index 5"
+"Mod+Ctrl+6" = "window-move-to-workspace-silent --index 6"
+"Mod+Ctrl+7" = "window-move-to-workspace-silent --index 7"
+"Mod+Ctrl+8" = "window-move-to-workspace-silent --index 8"
+"Mod+Ctrl+9" = "window-move-to-workspace-silent --index 9"
+"Mod+Ctrl+0" = "window-move-to-workspace-silent --index 10"
+
+# Tabs
+"Mod+A" = "column-toggle-tabbed"
+"Mod+Shift+A" = "column-toggle-tab-bar"
+"Mod+Tab" = "column-focus-tab-next"
+"Mod+Shift+Tab" = "column-focus-tab-previous"
+
+# ── Output ──────────────────────────────────────────────
+"Mod+Ctrl+Left" = "output-focus-left"
+"Mod+Ctrl+Right" = "output-focus-right"
+"Mod+Ctrl+Shift+Left" = "window-move-to-output-left"
+"Mod+Ctrl+Shift+Right" = "window-move-to-output-right"
+
+# ── Wheel ───────────────────────────────────────────────
+"Mod+WheelDown" = { action = "workspace-next" }
+"Mod+WheelUp" = { action = "workspace-previous" }
+"Mod+Shift+WheelDown" = { action = "window-focus-next" }
+"Mod+Shift+WheelUp" = { action = "window-focus-previous" }
+
+# ── Screenshot ──────────────────────────────────────────
+"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+
+# ── Recording / Audio ───────────────────────────────────
 # Save instant replay on OBS (use websocket)
 "F8" = { action = "spawn obs-cmd --websocket obsws://127.0.0.1:4455/0y3KngYcXsKA9LFG replay save", repeat = false }
 
-# F13 to mute Microphone
+# F13 to mute microphone
 "XF86Tools" = { action = "spawn noctalia msg mic-mute", repeat = false }
-
-# ---- Movement ----
-# Focus
-"Mod+Left"  = "window-focus-left"
-"Mod+Right" = "window-focus-right"
-"Mod+Up"    = "window-focus-up"
-"Mod+Down"  = "window-focus-down"
-
-"Mod+Ctrl+Left"  = "output-focus-left"
-"Mod+Ctrl+Right" = "output-focus-right"
-
-# Move windows
-"Mod+Shift+Left"  = "window-move-left"
-"Mod+Shift+Right" = "window-move-right"
-"Mod+Shift+Up"    = "window-move-up"
-"Mod+Shift+Down"  = "window-move-down"
-
-# Alt-tab
-"Alt+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
-"Mod+Shift+D" = { action = "overview-toggle", repeat = false }
-
-# Maximize / fullscreen
-"Mod+D" = { action = "window-toggle-maximize", repeat = false }
-"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
-# NOTE: Mod+Alt+F ("fullscreen spoof", internal 0 / client 3) has no equivalent.
-
-# ---- Workspaces ----
-"Mod+Tab"       = "workspace-next"
-"Mod+Shift+Tab" = "workspace-previous"
-
-# Scratchpads
-"Mod+Shift+U" = { action = "window-move-to-scratchpad scratch", repeat = false }
-"Mod+U"       = { action = "scratchpad-toggle scratch", repeat = false }
-"Mod+Shift+O" = { action = "window-move-to-scratchpad obs", repeat = false }
-"Mod+O"       = { action = "scratchpad-toggle obs", repeat = false }
-"Mod+Shift+M" = { action = "window-move-to-scratchpad music", repeat = false }
-"Mod+M"       = { action = "scratchpad-toggle music", repeat = false }
-"Mod+K"       = { action = "scratchpad-toggle keepassxc", repeat = false }
-
-# Gaming Workspace
-"Mod+G"       = { action = "workspace-switch GAME", repeat = false }
-"Mod+Shift+G" = { action = "window-move-to-workspace GAME", repeat = false }
-
-# Workspaces 1-10 (key 0 = workspace 10)
-"Mod+1" = "workspace-switch 一"
-"Mod+2" = "workspace-switch 二"
-"Mod+3" = "workspace-switch 三"
-"Mod+4" = "workspace-switch 四"
-"Mod+5" = "workspace-switch 五"
-"Mod+6" = "workspace-switch 六"
-"Mod+7" = "workspace-switch 七"
-"Mod+8" = "workspace-switch 八"
-"Mod+9" = "workspace-switch 九"
-"Mod+0" = "workspace-switch 十"
-
-"Mod+Shift+1" = "window-move-to-workspace 一"
-"Mod+Shift+2" = "window-move-to-workspace 二"
-"Mod+Shift+3" = "window-move-to-workspace 三"
-"Mod+Shift+4" = "window-move-to-workspace 四"
-"Mod+Shift+5" = "window-move-to-workspace 五"
-"Mod+Shift+6" = "window-move-to-workspace 六"
-"Mod+Shift+7" = "window-move-to-workspace 七"
-"Mod+Shift+8" = "window-move-to-workspace 八"
-"Mod+Shift+9" = "window-move-to-workspace 九"
-"Mod+Shift+0" = "window-move-to-workspace 十"
-
-"Mod+Ctrl+1" = "window-move-to-workspace-silent 一"
-"Mod+Ctrl+2" = "window-move-to-workspace-silent 二"
-"Mod+Ctrl+3" = "window-move-to-workspace-silent 三"
-"Mod+Ctrl+4" = "window-move-to-workspace-silent 四"
-"Mod+Ctrl+5" = "window-move-to-workspace-silent 五"
-"Mod+Ctrl+6" = "window-move-to-workspace-silent 六"
-"Mod+Ctrl+7" = "window-move-to-workspace-silent 七"
-"Mod+Ctrl+8" = "window-move-to-workspace-silent 八"
-"Mod+Ctrl+9" = "window-move-to-workspace-silent 九"
-"Mod+Ctrl+0" = "window-move-to-workspace-silent 十"
-
-# Move to adjacent workspace
-"Mod+Shift+bracketleft"  = "window-move-to-workspace-previous"
-"Mod+Shift+bracketright" = "window-move-to-workspace-next"
-"Mod+Ctrl+bracketleft"   = "window-move-to-workspace-silent-previous"
-"Mod+Ctrl+bracketright"  = "window-move-to-workspace-silent-next"
-
-# Scroll / step through workspaces
-"Mod+WheelDown" = { action = "workspace-next" }
-"Mod+WheelUp"   = { action = "workspace-previous" }
-"Mod+Period"    = "workspace-next"
-"Mod+Comma"     = "workspace-previous"

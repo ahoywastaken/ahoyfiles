@@ -1,19 +1,8 @@
-[layout]
-mode = "dwindle"
-gap = 6
-
-[layout.struts]
-left = 10
-right = 10
-top = 10
-bottom = 10
-
-[layout.dwindle]
-preserve_split = true
-
 [appearance]
-border_width = 0
-corner_radius = 15
+prefer_no_csd = true
+border_width = 1
+corner_radius = 20
+drag_opacity = 1.0
 
 [appearance.blur]
 enabled = true
@@ -23,12 +12,16 @@ passes = 3
 
 [appearance.shadow]
 enabled = true
-softness = 20
+softness = 12
 offset_x = 0
-offset_y = 2
+offset_y = 3
 
-[colors]
-shadow = "#00000020" 
+[appearance.tab_bar]
+style = "titles"
+position = "top"
+corner_radius = 10
+max_tabs = 5
+font = "GeistMono NF"
 
 [[window_rule]]
 blur = true
@@ -44,5 +37,6 @@ opacity = 1.0
 # Floating window styling
 [[window_rule]]
 match.is_floating = true
-corner_radius = 10
+corner_radius = 15
 border_width = 1
+

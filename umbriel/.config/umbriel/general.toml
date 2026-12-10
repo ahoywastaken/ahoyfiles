@@ -7,32 +7,13 @@ autostart = [
   #"sh -c '~/.local/bin/kew-launch'",
   "keepassxc",
 ]
+
 mod_key = "Super"
-focus_on_activate = true
+xwayland = true
 xwayland_native_resolution = true
 show_cheatsheet = false
+focus_on_activate = false
 
 [environment]
-QT_QPA_PLATFORMTHEME = "qt6ct"
-
-[overview]
-zoom = 0.5
-scroll_factor_horizontal = 1.0
-scroll_factor_vertical = 1.0
-background_blur = true
-workspace_wallpaper = true
-shortcuts = true
-shortcut_keys = "1234567890"
-
-[[scratchpad]]
-name = "scratch"
-
-[[scratchpad]]
-name = "obs"
-
-[[scratchpad]]
-name = "music"
-
-[[scratchpad]]
-name = "keepassxc"
-
+QT_QPA_PLATFORMTHEME = "qt5ct"
+QT_QPA_PLATFORMTHEME_QT6 = "qt6ct"
