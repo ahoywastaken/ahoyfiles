@@ -103,8 +103,7 @@ default_floating = true
 [[window_rule]]
 match.title = 'Picture-in-Picture'
 default_floating = true
-default_floating_size_px = { width = 760, height = 480 }
-default_position = { x = 20, y = 20, anchor = "bottom_right" }
+default_position = { x = 19, y = 10, anchor = "bottom_right" }
 
 # ── Wine / Proton (.exe) ────────────────────────────────
 [[window_rule]]

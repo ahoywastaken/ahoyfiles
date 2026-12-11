@@ -68,3 +68,7 @@ eval "$(zoxide init --cmd cd zsh)"
 
 export PATH=/home/ahoy/.local/bin:$PATH
 export EDITOR=nano
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/ahoy/.lmstudio/bin"
+# End of LM Studio CLI section
+

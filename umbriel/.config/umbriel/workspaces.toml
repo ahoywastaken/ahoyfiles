@@ -10,9 +10,9 @@ new_toward_cursor = true
 preserve_split = true
 
 [layout.scrolling]
-default_extent_fraction = 1
+default_extent_fraction = 0.5
 center_underfull_strip = true
-center_focused = "never"
+center_focused = "always"
 center_on_overview_select = false
 scroll_step = 60
 
