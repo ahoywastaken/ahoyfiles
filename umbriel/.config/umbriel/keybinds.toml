@@ -1,3 +1,6 @@
+[include]
+files = ["/usr/share/umbriel/effects/border/pulse/effect.toml"]
+
 [keybinds]
 # ── System ──────────────────────────────────────────────
 "Mod+Shift+R" = { action = "config-reload", repeat = false }
@@ -22,13 +25,13 @@
 "Mod+S" = { action = "spawn noctalia msg settings-toggle", repeat = false }
 
 # ── Media ───────────────────────────────────────────────
-"Mod+End" = { action = "submap media", repeat = false }
+"Mod+End" = { action = "effect-border-set pulse", submap = "media", repeat = false }
 "Mod+Page_Up" = { action = "spawn noctalia msg media previous", repeat = false }
 "Mod+Page_Down" = { action = "spawn noctalia msg media next", repeat = false }
 "submap[media],End" = { action = "spawn noctalia msg media toggle", repeat = false }
-"submap[media],Page_Up" = { action = "spawn noctalia msg media volume-up", repeat = false }
-"submap[media],Page_Down" = { action = "spawn noctalia msg media volume-down", repeat = false }
-"submap[media],Escape" = "submap reset"
+"submap[media],Page_Up" = "spawn noctalia msg media volume-up"
+"submap[media],Page_Down" = "spawn noctalia msg media volume-down"
+"submap[media],Escape" = { action = "effect-border-reset", submap = "reset" }
 
 # ── Window Management ───────────────────────────────────
 "Mod+Q" = { action = "window-close", repeat = false }

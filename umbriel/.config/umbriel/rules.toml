@@ -24,10 +24,14 @@ match.app_id = 'luciole'
 default_floating = true
 
 [[window_rule]]
-match.app_id = 'kitty'
+match.app_id = '^kitty$'
 default_floating = true
 default_floating_size_px = { width = 760, height = 480 }
 default_position = { x = 0, y = 0, anchor = "center" }
+
+[[window_rule]]
+match.title = '^nvim$'
+default_floating = false
 
 [[window_rule]]
 match.app_id = '^(vesktop|discord)$'
