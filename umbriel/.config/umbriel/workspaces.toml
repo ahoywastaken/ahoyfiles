@@ -11,7 +11,7 @@ preserve_split = true
 
 [layout.scrolling]
 default_extent_fraction = 0.5
-center_underfull_strip = true
+center_underfull_strip = false
 center_focused = "always"
 center_on_overview_select = false
 scroll_step = 60
@@ -43,3 +43,4 @@ name = "music"
 
 [[scratchpad]]
 name = "keepassxc"
+
