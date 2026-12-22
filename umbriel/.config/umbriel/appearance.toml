@@ -2,18 +2,19 @@
 prefer_no_csd = true
 border_width = 1
 corner_radius = 20
-drag_opacity = 1.0
+drag_opacity = 0.9
 
 [appearance.blur]
 enabled = true
 optimized = true
 radius = 5
 passes = 3
+noise = 0
 
 [appearance.shadow]
 enabled = true
 softness = 12
-offset_x = 0
+offset_x = 3
 offset_y = 3
 
 [appearance.tab_bar]
@@ -39,4 +40,3 @@ opacity = 1.0
 match.is_floating = true
 corner_radius = 15
 border_width = 1
-

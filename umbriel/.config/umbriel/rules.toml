@@ -54,7 +54,8 @@ default_floating_size = { width = 0.7, height = 0.7 }
 match.title = 'Little Zen'
 default_floating = true
 
-# ── Scratchpads (hidden on open, like no_initial_focus) ─
+# ── Scratchpads ─────────────────────────────────────────
+
 [[window_rule]]
 match.app_id = '^org\.keepassxc\.KeePassXC$'
 default_scratchpad = "keepassxc"
@@ -73,7 +74,7 @@ default_floating_size_px = { width = 404, height = 642 }
 default_position = { x = 80, y = -331, anchor = "left" }
 
 [[window_rule]]
-match.app_id = '^meiro$'
+match.app_id = '^ytm-rs$'
 default_scratchpad = "music"
 default_floating = true
 default_floating_size_px = { width = 1000, height = 642 }
@@ -82,7 +83,10 @@ default_position = { x = 80, y = 331, anchor = "left" }
 # ── Dialogs & Utility Windows ───────────────────────────
 # Utility windows
 [[window_rule]]
-match.app_id = ['^(kvantummanager|qt[56]ct|nwg-look)$', '^(org\.pulseaudio\.pavucontrol|blueman-manager|nm-applet|nm-connection-editor)$']
+match.app_id = [
+  '^(kvantummanager|qt[56]ct|nwg-look)$',
+  '^(org\.pulseaudio\.pavucontrol|blueman-manager|nm-applet|nm-connection-editor)$',
+]
 default_floating = true
 
 [[window_rule]]
@@ -138,7 +142,7 @@ match.app_id = '^(steam_app.*|gamescope)$'
 default_workspace = "GAME"
 default_output = "DP-1"
 default_focused = true
-background_render = true   # render_unfocused
+background_render = true                   # render_unfocused
 
 # Steam client windows
 [[window_rule]]

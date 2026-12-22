@@ -19,6 +19,7 @@ files = ["/usr/share/umbriel/effects/border/pulse/effect.toml"]
 "Ctrl+Alt+Z" = { action = "spawn zen-browser", repeat = false }
 "Mod+E" = { action = "spawn luciole", repeat = false }
 "Ctrl+Shift+Escape" = { action = "spawn missioncenter", repeat = false }
+"Mod+N" = { action = "spawn kitty nvim", repeat = false }
 
 # ── Noctalia Panels ─────────────────────────────────────
 "Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
@@ -54,8 +55,8 @@ files = ["/usr/share/umbriel/effects/border/pulse/effect.toml"]
 
 # ── Window Switcher ─────────────────────────────────────
 "Alt+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
-"Mod+Shift+D" = { action = "overview-toggle", repeat = false }
-"Mod+Shift+P" = { action = "overview-toggle spread", repeat = false }
+"Mod+Shift+D" = { action = "overview-toggle spread", repeat = false }
+"Mod+Shift+P" = { action = "overview-toggle", repeat = false }
 
 # ── Scratchpads ─────────────────────────────────────────
 "Mod+Shift+U" = { action = "window-move-to-scratchpad scratch", repeat = false }

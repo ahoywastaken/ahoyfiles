@@ -3,7 +3,7 @@ autostart = [
   "noctalia",
   "discord",
   "obs --startreplaybuffer",
-  "gtk-launch meiro",
+  "gtk-launch ytm-rs",
   #"sh -c '~/.local/bin/kew-launch'",
   "keepassxc",
 ]
